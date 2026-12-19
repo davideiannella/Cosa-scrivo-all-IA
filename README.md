@@ -26,6 +26,10 @@ Il [catalogo completo](docs/CATALOGO.md) segue l’ordine degli esempi nel libro
 3. Confronta la risposta con il controllo e prova la variante.
 4. Annota quello che cambia nella [scheda PROVA](docs/PROVA.md).
 
+## Risultati delle prove
+
+Dopo aver provato i prompt, confronta le tue risposte con i [risultati dell’agente IA](docs/RISULTATI.md). Nel cartaceo trovi le dieci prove alle pagine 139–148.
+
 ## Dove trovare i materiali
 
 | File | Contenuto |
