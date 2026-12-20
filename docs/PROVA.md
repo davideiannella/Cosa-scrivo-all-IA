@@ -4,7 +4,7 @@
 
 ## Un invito da correggere
 
-Il metodo è a pagina 62. Questo esercizio riprende la pagina 63. Prova a individuare l’errore prima di leggere la spiegazione.
+Il metodo è a pagina 64. Questo esercizio riprende la pagina 65. Prova a individuare l’errore prima di leggere la spiegazione.
 
 **Avviso della biblioteca**
 
@@ -13,7 +13,7 @@ Il metodo è a pagina 62. Questo esercizio riprende la pagina 63. Prova a indivi
 **Richiesta da copiare**
 
 ```text
-Prepara una bozza di due frasi per il gruppo. Lascia a me l’invio. Venerdì l’incontro in biblioteca si sposta dal cortile alla sala al primo piano. Iniziamo alle 17 invece che alle 16. Chi vuole può portare una poesia. Indica il giorno, il nuovo orario e il nuovo luogo. Tralascia le vecchie indicazioni. Chiarisci che la poesia è facoltativa.
+Scrivi per il gruppo un messaggio di due frasi. Lo invierò io. Indica il giorno, il nuovo orario e il nuovo luogo. Tralascia le vecchie indicazioni. Spiega che ognuno può scegliere se portare una poesia. Ecco l’avviso della biblioteca. “L’incontro di venerdì in biblioteca si terrà nella sala al primo piano anziché nel cortile. Cominceremo alle 17 invece che alle 16. Chi vuole può portare una poesia.”
 ```
 
 **Esempio di risposta con un errore**
@@ -36,7 +36,7 @@ Chi legge «dovrà» pensa di dover portare una poesia per entrare. L’avviso d
 
 > «Venerdì alle 17 ci vediamo nella sala al primo piano della biblioteca. Chi vuole può portare una poesia.»
 
-Ora è chiaro che si può partecipare anche senza poesia. Se avevi già inviato la prima versione, avvisa le stesse persone della correzione.
+Ora è chiaro che si può partecipare anche senza poesia. Se avevi già inviato il messaggio con la parola «dovrà», avvisa le stesse persone della correzione.
 
 ## Diario da copiare
 
