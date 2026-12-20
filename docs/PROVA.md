@@ -1,24 +1,58 @@
-# Scheda PROVA
+# Il metodo PROVA
 
-Copia la scheda in un documento personale. Usa dati inventati quando condividi un esempio.
+[Guida](../README.md) · [Catalogo](CATALOGO.md) · [Primi esempi](ESEMPI.md)
 
-| Passaggio | Domanda | Esempio P001 |
-|---|---|---|
-| Precisa | Che cosa deve sapere chi legge? | Dove e quando incontrarsi |
-| Riduci | Che cosa posso omettere? | Nomi e numeri dei partecipanti |
-| Osserva | Quale parola cambia il senso? | «Dovrà» trasforma una scelta in obbligo |
-| Verifica | Quale frase fa fede? | «Portare una poesia è facoltativo» |
-| Agisci | Che cosa decido? | Correggo il messaggio prima di inviarlo |
+## Un invito da correggere
 
-## Diario della prova
+Il metodo è a pagina 83. Questo esercizio riprende la pagina 84. Prova a individuare l’errore prima di leggere la spiegazione.
+
+**Avviso della biblioteca**
+
+> «L’incontro di venerdì in biblioteca si terrà nella sala al primo piano anziché nel cortile. Cominceremo alle 17 invece che alle 16. Chi vuole può portare una poesia.»
+
+**Richiesta da copiare**
+
+```text
+Venerdì l’incontro in biblioteca si sposta dal cortile alla sala al primo piano. Iniziamo alle 17 invece che alle 16. Chi vuole può portare una poesia. Avvisa il gruppo. Indica il giorno, il nuovo orario e il nuovo luogo. Tralascia le vecchie indicazioni. Chiarisci che portare una poesia è facoltativo.
+```
+
+**Esempio di risposta con un errore**
+
+> «Venerdì alle 17 ci vediamo nella sala al primo piano della biblioteca. Ognuno dovrà portare una poesia.»
+
+**Che cosa è cambiato?**
+
+Chi legge «dovrà» pensa di dover portare una poesia per entrare. L’avviso dice «chi vuole può». Una persona che non ha preparato una poesia potrebbe così rinunciare all’incontro.
+
+| Passaggio | Come lo applico all’invito |
+|---|---|
+| **P**recisa | Voglio dire al gruppo quando e dove trovarsi e che cosa può portare. |
+| **R**iduci | Bastano i dati dell’avviso. Lascio fuori nomi e recapiti dei partecipanti. |
+| **O**sserva | Nella risposta leggo «dovrà». |
+| **V**erifica | Rileggo «chi vuole può» nell’avviso. Portare una poesia è facoltativo. |
+| **A**gisci | Correggo la seconda frase prima di inviare l’invito. |
+
+**Messaggio corretto**
+
+> «Venerdì alle 17 ci vediamo nella sala al primo piano della biblioteca. Chi vuole può portare una poesia.»
+
+Ora è chiaro che si può partecipare anche senza poesia. Se avevi già inviato la prima versione, avvisa le stesse persone della correzione.
+
+## Diario da copiare
+
+Usa un quaderno o un documento personale. Se condividi l’esercizio, usa solo dati inventati.
 
 ```text
 Data, strumento e numero dell’esercizio
-Obiettivo
-Prompt con dati inventati
-Risposta da controllare
-Un solo dettaglio modificato
-Risultato atteso e risultato osservato
-Fonte consultata o persona competente
-Decisione finale e motivo
+P · Quale risultato mi serve? Per chi?
+R · Quali dati posso togliere?
+Richiesta inviata
+Risposta ricevuta
+O · Quale dettaglio potrebbe essere sbagliato?
+V · Con quale testo, calcolo o persona l’ho controllato?
+A · Che cosa ho deciso di fare? Perché?
+Seconda prova · Che cosa ho cambiato?
+Nuova risposta · Quale differenza ho notato?
 ```
+
+Per riprovare, passa a [P001](CATALOGO.md#p001) e cambia una sola condizione.
