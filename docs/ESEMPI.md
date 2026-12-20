@@ -246,7 +246,7 @@ Leggi questo avviso. “Laboratorio gratuito sabato e domenica. Solo il sabato �
 
 1. **Fermati.** Non scegliere subito una delle due risposte.
 2. **Trova la differenza.** A dice «gratuito». B dice «5 euro».
-3. **Rileggi l’avviso originale.** Sabato devi prenotare. E il costo?
+3. **Rileggi l’avviso originale.** Cerca le parole che indicano se devi prenotare e quanto devi pagare.
 4. **Cerca la parola decisiva.** «Gratuito» significa che non paghi. Ha ragione A. Il chatbot B ha inventato i 5 euro.
 5. **Chiedi conferma se hai dubbi.** Se il prezzo manca, domanda a chi organizza «Quanto costa partecipare sabato?».
 
@@ -303,6 +303,8 @@ Il museo scrive “Ingresso gratuito la prima domenica di ogni mese, esclusivame
 <summary>Controlla se puoi visitare la mostra gratis</summary>
 
 **Che cosa controllare**
+
+La collezione permanente comprende le opere che rimangono nel museo. Una mostra temporanea, invece, è un’esposizione che puoi visitare soltanto per un periodo limitato.
 
 Rileggi l’avviso del museo. In quale domenica si entra gratis? Quali opere puoi vedere gratis? L’avviso dice quanto costa visitare la mostra temporanea?
 

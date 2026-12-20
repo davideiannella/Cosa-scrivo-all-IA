@@ -50,7 +50,9 @@ Nel [caso di pagina 96](ESEMPI.md#confronto) un chatbot ti dice che il laborator
 | **V**erifica | Nell’avviso leggo «Laboratorio gratuito» e «Solo il sabato è obbligatoria la prenotazione». |
 | **A**gisci | Per sabato devo prenotare e il costo è zero. Se nell’avviso mancasse il prezzo, chiederei conferma a chi organizza prima di avvisare il gruppo. |
 
-Quando arrivi a **V · Verifica**, prova anche a togliere la parola «gratuito» dall’avviso. Quanto costa ora il laboratorio? Il prezzo è sconosciuto. Prima di avvisare il gruppo, chiedi a chi organizza «Quanto costa partecipare sabato?».
+Quando arrivi a **V · Verifica**, rileggi l’avviso originale. Cerca le parole che indicano se devi prenotare e quanto devi pagare.
+
+Ora prova a togliere la parola «gratuito» dall’avviso. Quanto costa ora il laboratorio? Il prezzo è sconosciuto. Prima di avvisare il gruppo, chiedi a chi organizza «Quanto costa partecipare sabato?».
 
 **Attenzione.** Due chatbot possono dare la stessa risposta sbagliata. Per esercitarti, [controlla l’avviso del museo](ESEMPI.md#museo).
 

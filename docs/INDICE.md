@@ -9,8 +9,8 @@ I numeri indicano la pagina in cui trovi la richiesta nell’edizione cartacea d
 | Pagina | Che cosa puoi fare |
 |---:|---|
 | 66 | [Chiedere conferma quando manca un’informazione](ESEMPI.md#biblioteca) |
-| 68 | [Verificare due risposte uguali](ESEMPI.md#museo) |
-| 96 | [Controllare due risposte diverse in cinque passi](ESEMPI.md#confronto) |
+| 68 | [Verificare se l’ingresso gratuito vale anche per la mostra temporanea](ESEMPI.md#museo) |
+| 96 | [Verificare in cinque passi se occorre prenotare e quanto costa il laboratorio](ESEMPI.md#confronto) |
 
 Nelle tabelle che seguono, i numeri nella colonna «Richieste» contano i riquadri con le richieste. Una stessa richiesta può avere più risposte di esempio.
 

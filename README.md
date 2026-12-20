@@ -1,6 +1,6 @@
 # Cosa scrivo all’IA?
 
-Esercizi per i lettori del manuale di **Davide Iannella** · Aggiornati il 20 dicembre 2026
+Esercizi per i lettori del manuale di **Davide Iannella** · Aggiornati il 21 dicembre 2026
 
 Vuoi scrivere un invito, controllare un preventivo o capire un avviso? Qui puoi provare una richiesta, leggere una possibile risposta e scoprire come verificarla. Puoi usare la chat che preferisci oppure carta e penna.
 
@@ -22,9 +22,9 @@ Usa solo dati inventati. Anche senza il nome, il mestiere e l’indirizzo posson
 
 Uno dice che il laboratorio è gratuito. L’altro dice che costa 5 euro. Come fai a sapere chi ha ragione? Prova i tre casi del libro. Le risposte sono inventate per l’esercizio.
 
-- **Pagina 96** · [Il laboratorio](docs/ESEMPI.md#confronto). Verifica il prezzo in cinque passi.
+- **Pagina 96** · [Il laboratorio](docs/ESEMPI.md#confronto). In cinque passi, controlla se devi prenotare e quanto devi pagare.
 - **Pagina 66** · [La biblioteca](docs/ESEMPI.md#biblioteca). L’avviso non dice se occorre prenotare. Scrivi la domanda da fare al banco prestiti.
-- **Pagina 68** · [Il museo](docs/ESEMPI.md#museo). Le due chat sono d’accordo. Controlla se l’avviso conferma la loro risposta.
+- **Pagina 68** · [Il museo](docs/ESEMPI.md#museo). Distingui la collezione permanente dalla mostra temporanea. Scopri a quali opere si riferisce l’ingresso gratuito.
 
 **Attenzione.** Anche due chatbot che danno la stessa risposta possono sbagliare. Controlla le informazioni importanti sulle fonti ufficiali. Se serve, rivolgiti a un professionista del settore.
 
