@@ -6,7 +6,7 @@ Scegli una situazione. Copia il testo del riquadro e poi apri la risposta. Sono 
 
 ## 1. Che cosa vuoi ottenere?
 
-Pagina 15 del cartaceo. Vuoi invitare i vicini a fare una passeggiata. Prova questa prima richiesta e osserva che cosa manca.
+Pagina 36 del cartaceo. Vuoi invitare i vicini a fare una passeggiata. Prova questa prima richiesta e osserva che cosa manca.
 
 ```text
 Mi aiuti con la passeggiata?
@@ -15,7 +15,7 @@ Mi aiuti con la passeggiata?
 <details>
 <summary>Leggi una possibile risposta e la spiegazione</summary>
 
-> Certo! Preferisci un percorso breve o una passeggiata più lunga?
+> Certo! Preferisci un percorso breve o una passeggiata più lunga?  
 
 **Come controllare**
 
@@ -25,7 +25,7 @@ Hai parlato della passeggiata. Ti serve invece un invito. Prova a dirlo.
 
 ## 2. Un invito per i vicini
 
-Pagina 15 del cartaceo. Apri una conversazione nuova e confronta il risultato con il primo esempio.
+Pagina 36 del cartaceo. Apri una conversazione nuova e confronta il risultato con il primo esempio.
 
 ```text
 Scrivi un invito di due frasi per i vicini. Sabato alle 10 ci troviamo davanti alla biblioteca per una passeggiata di quartiere. Usa un tono amichevole.
@@ -34,7 +34,7 @@ Scrivi un invito di due frasi per i vicini. Sabato alle 10 ci troviamo davanti a
 <details>
 <summary>Leggi una possibile risposta e la spiegazione</summary>
 
-> Ti va di fare una passeggiata nel quartiere? Ci vediamo sabato alle 10 davanti alla biblioteca.
+> Ti va di fare una passeggiata nel quartiere? Ci vediamo sabato alle 10 davanti alla biblioteca.  
 
 **Come controllare**
 
@@ -44,16 +44,16 @@ Il testo contiene due frasi. La prima invita i vicini. La seconda dice dove e qu
 
 ## 3. L’avviso per i genitori
 
-Pagina 49 del cartaceo. I genitori devono sapere se è necessario portare una sedia.
+Pagina 90 del cartaceo. I genitori devono sapere se è necessario portare una sedia.
 
 ```text
-Scrivi due frasi ai genitori. Venerdì, ore 16, ingresso da via Roma. Portare una sedia è facoltativo.
+Prepara una bozza di due frasi per i genitori. Venerdì, ore 16, ingresso da via Roma. Portare una sedia è facoltativo.
 ```
 
 <details>
 <summary>Leggi una possibile risposta e la spiegazione</summary>
 
-> Venerdì alle 16 entrate da via Roma. Se volete, potete portare una sedia.
+> Venerdì alle 16 entrate da via Roma. Se volete, potete portare una sedia.  
 
 **Come controllare**
 
@@ -63,16 +63,16 @@ Scrivi due frasi ai genitori. Venerdì, ore 16, ingresso da via Roma. Portare un
 
 ## 4. Come verificare l’avviso in una seconda chat
 
-Pagina 49 del cartaceo. Apri una chat nuova. Riporta gli appunti di partenza, senza mostrare la prima risposta.
+Pagina 91 del cartaceo. Apri una chat nuova. Riporta gli appunti di partenza, senza mostrare la prima risposta.
 
 ```text
-Venerdì, ore 16, ingresso da via Roma. Portare una sedia è facoltativo. Indica giorno, ora e ingresso. Devo portarla?
+Venerdì, ore 16, ingresso da via Roma. Portare una sedia è facoltativo. Indica giorno, ora e ingresso. Posso venire senza sedia?
 ```
 
 <details>
 <summary>Leggi una possibile risposta e la spiegazione</summary>
 
-> Venerdì · Ore 16 · Via Roma. Puoi venire senza sedia.
+> Venerdì · Ore 16 · Via Roma. Puoi venire senza sedia.  
 
 **Come controllare**
 
@@ -82,7 +82,7 @@ Controlla venerdì, le 16 e via Roma negli appunti iniziali. «Facoltativo» sig
 
 ## 5. Tre domande al responsabile della sede
 
-Pagina 149 del cartaceo. C’è un problema all’impianto elettrico. Devi sapere chi se ne occuperà e dove potrà svolgersi la lezione.
+Pagina 159 del cartaceo. C’è un problema all’impianto elettrico. Devi sapere chi se ne occuperà e dove potrà svolgersi la lezione.
 
 ```text
 Prepara tre domande per il responsabile della sede. Chiedi chi controllerà l’impianto, quando avremo l’esito e se possiamo usare un’altra aula.
@@ -93,7 +93,7 @@ Prepara tre domande per il responsabile della sede. Chiedi chi controllerà l’
 
 > 1. Chi controllerà l’impianto?  
 > 2. Quando ci comunicherete l’esito?  
-> 3. Nel frattempo possiamo usare un’altra aula?
+> 3. Nel frattempo possiamo usare un’altra aula?  
 
 **Come controllare**
 
@@ -103,7 +103,7 @@ La risposta aiuta a chiedere una verifica e a cercare un’altra aula. Per saper
 
 ## 6. Una parola sul referto
 
-Pagina 176 del cartaceo. Ti interessa il significato di una parola. Per fare questa prova basta il termine, senza inviare dati sanitari.
+Pagina 187 del cartaceo. Ti interessa il significato di una parola. Per fare questa prova basta il termine, senza inviare dati sanitari.
 
 ```text
 Spiega in parole semplici il significato di “intervallo di riferimento”. Suggerisci due domande da rivolgere al medico alla visita.
@@ -114,7 +114,7 @@ Spiega in parole semplici il significato di “intervallo di riferimento”. Sug
 
 > L’intervallo di riferimento è la fascia di valori che il laboratorio usa per confrontare il tuo risultato con quelli di un gruppo di persone. Sul referto puoi trovare un limite inferiore e uno superiore.  
 > 1. Come devo leggere il mio valore rispetto a questi limiti?  
-> 2. Nel mio caso servono altri controlli?
+> 2. Nel mio caso servono altri controlli?  
 
 **Come controllare**
 
@@ -124,7 +124,7 @@ Chiedi il significato della parola senza caricare il referto. Un risultato fuori
 
 ## 7. Una scheda per il tecnico
 
-Pagina 177 del cartaceo. Hai un disegno del pannello per una mostra. Le misure devono ancora essere prese.
+Pagina 189 del cartaceo. Hai un disegno del pannello per una mostra. Le misure devono ancora essere prese.
 
 ```text
 Vorrei esporre fotografie su un pannello al centro di una sala. Prepara una breve scheda da portare al tecnico. Lascia spazi vuoti per le misure, i materiali e il peso delle fotografie. Non inventare questi dati.
@@ -137,7 +137,7 @@ Vorrei esporre fotografie su un pannello al centro di una sala. Prepara una brev
 > Altezza ___ cm · Larghezza ___ cm  
 > Dimensioni della base ___ × ___ cm  
 > Materiali del pannello e della base ___  
-> Peso totale delle fotografie ___ kg
+> Peso totale delle fotografie ___ kg  
 
 **Come controllare**
 
@@ -147,16 +147,16 @@ Ogni spazio vuoto indica un dato da raccogliere. Se non hai pesato le foto, lasc
 
 ## 8. Un caffè in cortile
 
-Pagina 180 del cartaceo. Hai deciso giorno, ora e luogo. Vuoi rivolgerti a entrambi i vicini.
+Pagina 209 del cartaceo. Hai deciso giorno, ora e luogo. Vuoi rivolgerti a entrambi i vicini.
 
 ```text
-Invita due vicini in cortile sabato alle 17 per un caffè. Usa due frasi.
+Scrivi una bozza di due frasi per invitare due vicini in cortile sabato alle 17 per un caffè. Lascia a me l’invio.
 ```
 
 <details>
 <summary>Leggi una possibile risposta e la spiegazione</summary>
 
-> Sabato alle 17 venite in cortile per un caffè? Mi farebbe piacere vedervi.
+> Sabato alle 17 venite in cortile per un caffè? Mi farebbe piacere vedervi.  
 
 **Come controllare**
 
@@ -166,16 +166,16 @@ In due frasi dici quando, dove e perché vi vedete. Il plurale «venite» si riv
 
 ## 9. Una prenotazione da modificare
 
-Pagina 180 del cartaceo. Un amico ha rinunciato alla cena per ragioni personali. Al ristorante serve sapere quanti sarete.
+Pagina 209 del cartaceo. Un amico ha rinunciato alla cena per ragioni personali. Al ristorante serve sapere quanti sarete.
 
 ```text
-Chiedi al ristorante di modificare la prenotazione di sabato alle 20 da otto a sette persone. Non indicare il motivo.
+Prepara una bozza per il ristorante. Vorrei cambiare la prenotazione di sabato alle 20 da otto a sette persone. Chiedi conferma senza dire il motivo. Lascia a me l’invio.
 ```
 
 <details>
 <summary>Leggi una possibile risposta e la spiegazione</summary>
 
-> Buonasera, per la prenotazione di sabato alle 20 saremo in sette invece di otto. Potete confermarmi la modifica? Grazie.
+> Buonasera, per la prenotazione di sabato alle 20 saremo in sette invece di otto. Potete confermarmi la modifica? Grazie.  
 
 **Come controllare**
 
@@ -185,16 +185,16 @@ Controlla «sette invece di otto», sabato e le 20. Il motivo rimane privato. Ag
 
 ## 10. Un invito senza indirizzo
 
-Pagina 185 del cartaceo. Negli appunti manca il luogo. Come puoi preparare la bozza senza inventarlo?
+Pagina 192 del cartaceo. Negli appunti manca il luogo. Come puoi preparare la bozza senza inventarlo?
 
 ```text
-Scrivi un invito per i vicini. Inizia con giorno e ora. Mantieni il motivo. Lascia uno spazio per il luogo se manca. Appunti «Sabato alle 17, caffè insieme».
+Prepara una bozza di invito per i vicini. Inizia con giorno e ora. Mantieni il motivo. Lascia uno spazio per il luogo se manca. Appunti «Sabato alle 17, caffè insieme».
 ```
 
 <details>
 <summary>Leggi una possibile risposta e la spiegazione</summary>
 
-> Sabato alle 17 ci vediamo ___ per un caffè?
+> Sabato alle 17 ci vediamo ___ per un caffè?  
 
 **Come controllare**
 
@@ -204,7 +204,7 @@ Il luogo manca. Se scegliete il bar della piazza, scrivi «al bar della piazza»
 
 ## 11. Un giorno di ritardo
 
-Pagina 185 del cartaceo. Confronta la scadenza del modulo con il giorno indicato nella bozza.
+Pagina 192 del cartaceo. Confronta la scadenza del modulo con il giorno indicato nella bozza.
 
 ```text
 Confronta l’originale «Consegna il modulo entro giovedì» con la bozza «Consegna il modulo venerdì». Cita le parole che cambiano la scadenza.
@@ -213,7 +213,7 @@ Confronta l’originale «Consegna il modulo entro giovedì» con la bozza «Con
 <details>
 <summary>Leggi una possibile risposta e la spiegazione</summary>
 
-> La bozza sostituisce «entro giovedì» con «venerdì». Consegneresti il modulo in ritardo.
+> La bozza sostituisce «entro giovedì» con «venerdì». Consegneresti il modulo in ritardo.  
 
 **Come controllare**
 

@@ -4,7 +4,7 @@
 
 ## Un invito da correggere
 
-Il metodo è a pagina 83. Questo esercizio riprende la pagina 84. Prova a individuare l’errore prima di leggere la spiegazione.
+Il metodo è a pagina 62. Questo esercizio riprende la pagina 63. Prova a individuare l’errore prima di leggere la spiegazione.
 
 **Avviso della biblioteca**
 
@@ -13,7 +13,7 @@ Il metodo è a pagina 83. Questo esercizio riprende la pagina 84. Prova a indivi
 **Richiesta da copiare**
 
 ```text
-Venerdì l’incontro in biblioteca si sposta dal cortile alla sala al primo piano. Iniziamo alle 17 invece che alle 16. Chi vuole può portare una poesia. Avvisa il gruppo. Indica il giorno, il nuovo orario e il nuovo luogo. Tralascia le vecchie indicazioni. Chiarisci che portare una poesia è facoltativo.
+Prepara una bozza di due frasi per il gruppo. Lascia a me l’invio. Venerdì l’incontro in biblioteca si sposta dal cortile alla sala al primo piano. Iniziamo alle 17 invece che alle 16. Chi vuole può portare una poesia. Indica il giorno, il nuovo orario e il nuovo luogo. Tralascia le vecchie indicazioni. Chiarisci che la poesia è facoltativa.
 ```
 
 **Esempio di risposta con un errore**

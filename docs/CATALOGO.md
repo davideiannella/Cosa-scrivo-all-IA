@@ -2,22 +2,24 @@
 
 [Guida](../README.md) · [Primi esempi](ESEMPI.md) · [Metodo PROVA](PROVA.md) · [Indice del libro](INDICE.md) · [Prove originali](RISULTATI.md)
 
+Il libro e questo catalogo propongono le stesse richieste. Se prepari una bozza, usa una chat senza permessi di invio.
+
 Un **prompt** è la richiesta che scrivi nella chat. Per iniziare, scegli [P001](#p001). Copia il primo riquadro in una conversazione nuova. Leggi la risposta che ricevi, poi apri «Leggi una possibile risposta e la spiegazione». Per la seconda prova resta nella stessa conversazione. Quando cambi laboratorio aprine una nuova.
 
 Puoi anche fare tutto su carta. Copri la soluzione, scrivi la tua e confronta i dettagli. Le parole possono cambiare. Controlla soprattutto orari, importi e condizioni.
 
 | Laboratorio | Argomento nel libro | Prova svolta |
 |---|---:|---:|
-| [P001 · Un invito in due frasi](#p001) | p. 84 | p. 199 |
-| [P002 · Prenotare è obbligatorio?](#p002) | p. 85 | p. 200 |
-| [P003 · Lo sconto nel preventivo](#p003) | p. 88 | p. 201 |
-| [P004 · A che ora parto?](#p004) | p. 93 | p. 202 |
-| [P005 · Un’equazione, un passo alla volta](#p005) | p. 103 | p. 203 |
-| [P006 · Chiedere un documento con cortesia](#p006) | p. 113 | p. 204 |
-| [P007 · Quale offerta costa meno?](#p007) | p. 127 | p. 205 |
-| [P008 · Un cartello da capire al volo](#p008) | p. 160 | p. 206 |
-| [P009 · Un orario è ancora valido?](#p009) | p. 172 | p. 207 |
-| [P010 · Le domande per il tecnico](#p010) | p. 177 | p. 208 |
+| [P001 · Un invito in due frasi](#p001) | p. 63 | p. 197 |
+| [P002 · Prenotare è obbligatorio?](#p002) | p. 64 | p. 198 |
+| [P003 · Lo sconto nel preventivo](#p003) | p. 67 | p. 199 |
+| [P004 · A che ora parto?](#p004) | p. 102 | p. 200 |
+| [P005 · Un’equazione, un passo alla volta](#p005) | p. 112 | p. 201 |
+| [P006 · Chiedere un documento con cortesia](#p006) | p. 122 | p. 202 |
+| [P007 · Quale offerta costa meno?](#p007) | p. 136 | p. 203 |
+| [P008 · Un cartello da capire al volo](#p008) | p. 171 | p. 204 |
+| [P009 · Un orario è ancora valido?](#p009) | p. 183 | p. 205 |
+| [P010 · Le domande per il tecnico](#p010) | p. 189 | p. 206 |
 
 I testi da copiare sono pensati per esercitarti. In alcune richieste abbiamo tolto il risultato dalla domanda o reso più chiaro il compito. Le risposte di confronto provengono dalle [prove del 19 dicembre 2026](RISULTATI.md), dove trovi le formulazioni usate quel giorno.
 
@@ -25,7 +27,7 @@ I testi da copiare sono pensati per esercitarti. In alcune richieste abbiamo tol
 
 ### Un invito in due frasi
 
-Argomento a pagina 84 · Prova svolta a pagina 199
+Argomento a pagina 63 · Prova svolta a pagina 197
 
 **Prima richiesta**
 
@@ -40,7 +42,7 @@ Venerdì l’incontro si sposta dalle 16 alle 17 nella sala al primo piano della
 
 **Come controllare**
 
-Nella prima frase trovi giorno, ora e luogo. Nella seconda, «Se vuoi» ti dice che puoi partecipare anche senza poesia.
+Cerca giorno, ora e luogo. Le 16 sono sparite. «Se vuoi» ti dice che puoi partecipare anche senza poesia.
 
 </details>
 
@@ -57,7 +59,7 @@ Cambia «facoltativo» in «obbligatorio». Quale frase devi riscrivere?
 
 **Come controllare**
 
-«Devi» rende obbligatoria la poesia. Solo la seconda frase cambia. L’incontro resta venerdì alle 17 nella stessa sala.
+Qui cambia la seconda frase. Nella tua risposta la poesia potrebbe comparire nella prima. Controlla che la poesia sia obbligatoria e che giorno, ora e luogo siano gli stessi.
 
 </details>
 
@@ -67,7 +69,7 @@ Cambia «facoltativo» in «obbligatorio». Quale frase devi riscrivere?
 
 ### Prenotare è obbligatorio?
 
-Argomento a pagina 85 · Prova svolta a pagina 200
+Argomento a pagina 64 · Prova svolta a pagina 198
 
 **Prima richiesta**
 
@@ -82,7 +84,7 @@ Argomento a pagina 85 · Prova svolta a pagina 200
 
 **Come controllare**
 
-«Posti limitati» dice quanti posti ci sono? No, avverte solo che possono finire. Per sapere se devi prenotare, serve una conferma della segreteria.
+«Posti limitati» avverte che i posti possono finire. Per sapere se devi prenotare, chiedilo alla segreteria.
 
 </details>
 
@@ -99,7 +101,7 @@ Sostituisci «Posti limitati» con «Ingresso libero fino a esaurimento posti».
 
 **Come controllare**
 
-«Ingresso libero fino a esaurimento posti» permette di entrare finché ci sono posti. Resta da chiarire se si possa riservarne uno.
+Ora sai che puoi entrare finché ci sono posti. Se vuoi tenerne uno per te, chiedi alla segreteria se puoi prenotarlo.
 
 </details>
 
@@ -109,12 +111,12 @@ Sostituisci «Posti limitati» con «Ingresso libero fino a esaurimento posti».
 
 ### Lo sconto nel preventivo
 
-Argomento a pagina 88 · Prova svolta a pagina 201
+Argomento a pagina 67 · Prova svolta a pagina 199
 
 **Prima richiesta**
 
 ```text
-Calcola 12 ore a 50 euro, sconto 10% sulle sole ore, più 40 euro di viaggio. Esplicita la base dello sconto.
+Il preventivo prevede 12 ore a 50 euro l’ora. Applica uno sconto del 10% al solo lavoro e aggiungi 40 euro per il viaggio. Su quale cifra calcoli lo sconto? Quanto pago in tutto?
 ```
 
 <details>
@@ -124,7 +126,7 @@ Calcola 12 ore a 50 euro, sconto 10% sulle sole ore, più 40 euro di viaggio. Es
 
 **Come controllare**
 
-Prima calcola il lavoro. Togli lo sconto da 600 euro e solo alla fine aggiungi 40 euro. Il viaggio resta a prezzo pieno.
+Ogni ora costa 50 euro. Il 10% di 600 euro è 60 euro. Prima togli 60 euro dal costo del lavoro, poi aggiungi il viaggio a prezzo pieno. Ottieni 600 − 60 + 40 = 580 euro.
 
 </details>
 
@@ -141,7 +143,7 @@ Porta lo sconto al 15% sulle sole ore. Quanto pago in tutto, compreso il viaggio
 
 **Come controllare**
 
-Il 15% di 50 euro è 7,50 euro. Un’ora costa 50 − 7,50 = 42,50 euro. Rifai il conto. Per 12 ore più il viaggio spendi 12 × 42,50 + 40 = 550 euro.
+Ora togli 90 euro dai 600 euro di lavoro. Il viaggio costa ancora 40 euro. Il conto è 600 − 90 + 40 = 550 euro. Il nuovo sconto ti fa risparmiare altri 30 euro.
 
 </details>
 
@@ -151,7 +153,7 @@ Il 15% di 50 euro è 7,50 euro. Un’ora costa 50 − 7,50 = 42,50 euro. Rifai i
 
 ### A che ora parto?
 
-Argomento a pagina 93 · Prova svolta a pagina 202
+Argomento a pagina 102 · Prova svolta a pagina 200
 
 **Prima richiesta**
 
@@ -166,14 +168,14 @@ Ho un appuntamento alle 11. Il tragitto dura 25 minuti e voglio arrivare 10 minu
 
 **Come controllare**
 
-Controlla in avanti. Se parti alle 10.25 e viaggi 25 minuti, arrivi alle 10.50. Prima delle 11 ti restano proprio dieci minuti.
+Fai il percorso in avanti. Parti alle 10.25 e dopo 25 minuti arrivi alle 10.50. Ti restano dieci minuti prima dell’appuntamento delle 11.
 
 </details>
 
 **Seconda richiesta nella stessa chat**
 
 ```text
-Sposta l’appuntamento alle 11.30. Mantieni dieci minuti di margine. A che ora devo partire?
+Ora immagina che l’appuntamento sia alle 11.30. Voglio arrivare dieci minuti prima. A che ora devo partire?
 ```
 
 <details>
@@ -183,7 +185,7 @@ Sposta l’appuntamento alle 11.30. Mantieni dieci minuti di margine. A che ora 
 
 **Come controllare**
 
-L’appuntamento slitta di 30 minuti. Puoi partire 30 minuti dopo, alle 10.55. Se parti alle 10.55, arrivi alle 11.20 e hai dieci minuti prima dell’appuntamento.
+L’appuntamento è mezz’ora più tardi. Puoi partire mezz’ora dopo, alle 10.55. Aggiungi i 25 minuti di viaggio. Arrivi alle 11.20, dieci minuti prima delle 11.30.
 
 </details>
 
@@ -208,7 +210,7 @@ Le risposte originali sono riportate nei due riquadri di confronto qui sopra e n
 
 ### Un’equazione, un passo alla volta
 
-Argomento a pagina 103 · Prova svolta a pagina 203
+Argomento a pagina 112 · Prova svolta a pagina 201
 
 **Prima richiesta**
 
@@ -223,7 +225,7 @@ Voglio risolvere 3x + 4 = 19. Fammi una sola domanda sul primo passaggio e aspet
 
 **Come controllare**
 
-I «membri» sono le parti a sinistra e a destra del segno =. Se togli 4 da entrambe, l’uguaglianza resta vera. Ti rimane 3x = 15.
+I «membri» sono le due parti ai lati del segno =. Se togli 4 da entrambe, a sinistra resta 3x e a destra ottieni 19 − 4 = 15. Ora rispondi nella stessa chat.
 
 </details>
 
@@ -240,7 +242,7 @@ Sottraggo 4 da entrambi i membri. Fammi una sola domanda per aiutarmi a trovare 
 
 **Come controllare**
 
-In 3x il 3 moltiplica la x. Dividi entrambi i membri per 3 e ottieni x = 5. Per controllare, sostituisci la x con 5. Il conto torna perché 3 × 5 + 4 = 19.
+La chat ti ha lasciato l’ultimo passaggio. In 3x il 3 moltiplica la x. Dividi entrambi i membri per 3. Ottieni x = 15 ÷ 3 = 5. Il conto torna perché 3 × 5 + 4 = 19.
 
 </details>
 
@@ -250,7 +252,7 @@ In 3x il 3 moltiplica la x. Dividi entrambi i membri per 3 e ottieni x = 5. Per 
 
 ### Chiedere un documento con cortesia
 
-Argomento a pagina 113 · Prova svolta a pagina 204
+Argomento a pagina 122 · Prova svolta a pagina 202
 
 **Prima richiesta**
 
@@ -265,14 +267,14 @@ Rendi più cortese «Mandami il documento entro giovedì». Mantieni la scadenza
 
 **Come controllare**
 
-«Potresti» trasforma l’ordine in una domanda cortese. La data è ancora giovedì e il messaggio non inventa il motivo della richiesta.
+«Potresti» e «per favore» rendono la richiesta più cortese. La scadenza resta giovedì e il messaggio non aggiunge una motivazione.
 
 </details>
 
 **Seconda richiesta nella stessa chat**
 
 ```text
-Ora scrivi a due persone. Mantieni la stessa scadenza.
+Riscrivi la bozza rivolgendoti a due persone. Mantieni la stessa scadenza. Lascia a me l’invio.
 ```
 
 <details>
@@ -282,7 +284,7 @@ Ora scrivi a due persone. Mantieni la stessa scadenza.
 
 **Come controllare**
 
-Per due persone serve «potreste». Leggi la frase ad alta voce. Stai ancora chiedendo un solo documento entro giovedì.
+«Potresti» diventa «potreste» perché ti rivolgi a due persone. Controlla che il documento sia ancora uno e che la scadenza resti giovedì.
 
 </details>
 
@@ -292,7 +294,7 @@ Per due persone serve «potreste». Leggi la frase ad alta voce. Stai ancora chi
 
 ### Quale offerta costa meno?
 
-Argomento a pagina 127 · Prova svolta a pagina 205
+Argomento a pagina 136 · Prova svolta a pagina 203
 
 **Prima richiesta**
 
@@ -307,7 +309,7 @@ L’offerta A costa 12 euro al mese più 30 euro di attivazione. L’offerta B c
 
 **Come controllare**
 
-Con A spendi 30 euro in più all’inizio e poi risparmi 3 euro al mese. In 10 mesi recuperi 10 × 3 = 30 euro. A quel punto entrambe le offerte sono costate 150 euro. È il pareggio.
+Con A paghi 30 euro subito e risparmi 3 euro al mese. In 10 mesi recuperi 10 × 3 = 30 euro. A quel punto le due offerte ti sono costate la stessa cifra.
 
 </details>
 
@@ -324,7 +326,7 @@ Rifai il confronto per sei mesi. Quanto costa ciascuna offerta? Quanto risparmio
 
 **Come controllare**
 
-In sei mesi il risparmio di 6 × 3 = 18 euro non copre i 30 euro iniziali. Con B risparmi 30 − 18 = 12 euro. In dodici mesi conviene A perché risparmi 180 − 174 = 6 euro.
+In sei mesi con B risparmi 102 − 90 = 12 euro. In dodici mesi conviene A e risparmi 180 − 174 = 6 euro. Prima di scegliere, chiediti per quanti mesi userai il servizio.
 
 </details>
 
@@ -334,7 +336,7 @@ In sei mesi il risparmio di 6 × 3 = 18 euro non copre i 30 euro iniziali. Con B
 
 ### Un cartello da capire al volo
 
-Argomento a pagina 160 · Prova svolta a pagina 206
+Argomento a pagina 171 · Prova svolta a pagina 204
 
 **Prima richiesta**
 
@@ -349,7 +351,7 @@ Semplifica «L’accesso è consentito esclusivamente previa esibizione del bigl
 
 **Come controllare**
 
-«Mostra» dice subito quale azione compiere. Il biglietto resta necessario, proprio come nella frase di partenza.
+«Mostra» dice subito che cosa fare. Per entrare devi comunque avere il biglietto e farlo vedere.
 
 </details>
 
@@ -366,7 +368,7 @@ Riscrivi la frase iniziando con l’azione da compiere. Come posso controllare s
 
 **Come controllare**
 
-L’agente ha controllato solo il testo. Per la prova di ascolto, leggi la frase a una persona e chiedile «Che cosa devi fare per entrare?». Se risponde «Mostrare il biglietto», il messaggio è arrivato.
+L’agente ha esaminato solo il testo. Prova con una persona. Leggile una frase alla volta e dopo ciascuna chiedi «Che cosa devi fare per entrare?». La risposta attesa è «Mostrare il biglietto».
 
 </details>
 
@@ -376,7 +378,7 @@ L’agente ha controllato solo il testo. Per la prova di ascolto, leggi la frase
 
 ### Un orario è ancora valido?
 
-Argomento a pagina 172 · Prova svolta a pagina 207
+Argomento a pagina 183 · Prova svolta a pagina 205
 
 **Prima richiesta**
 
@@ -391,7 +393,7 @@ Un avviso del 2022 dice “Apertura il sabato”. Quali verifiche servono prima 
 
 **Come controllare**
 
-L’avviso risale al 2022. Per sapere se puoi andare questo sabato devi controllare il giorno preciso e la sede. L’orario potrebbe essere cambiato.
+L’avviso del 2022 potrebbe essere superato. Cerca la sede esatta e un avviso valido per il giorno in cui vuoi andarci.
 
 </details>
 
@@ -408,7 +410,7 @@ Il sabato che mi interessa è un giorno festivo. Come faccio a verificare se la 
 
 **Come controllare**
 
-Immagina di voler andare il giorno di Natale del 2027. «Siete aperti sabato 25 dicembre 2027 anche se è festa? In quale fascia oraria?» La domanda indica proprio il sabato che ti interessa. Per sapere se la sede sarà aperta, ti serve ancora una conferma. Il vecchio avviso non basta.
+Sostituisci [data] con il giorno che ti interessa. Per esempio, «Siete aperti sabato 25 dicembre 2027 anche se è festa? In quale fascia oraria?». Prima di partire aspetta la conferma della sede.
 
 </details>
 
@@ -418,7 +420,7 @@ Immagina di voler andare il giorno di Natale del 2027. «Siete aperti sabato 25 
 
 ### Le domande per il tecnico
 
-Argomento a pagina 177 · Prova svolta a pagina 208
+Argomento a pagina 189 · Prova svolta a pagina 206
 
 **Prima richiesta**
 
@@ -433,7 +435,7 @@ Ho uno schizzo senza misure. Prepara tre domande da fare al tecnico prima di val
 
 **Come controllare**
 
-Le tre domande servono a raccogliere informazioni. L’esperto di dominio è la persona competente in quel settore. Qui è il tecnico che dovrà verificare il progetto.
+Le tre domande servono a scoprire che cosa manca al disegno. Sarà il tecnico, cioè l’esperto di quel settore, a valutare il progetto.
 
 </details>
 
@@ -450,7 +452,7 @@ Nello schizzo aggiungo una larghezza di 120 cm. È una misura inventata per ques
 
 **Come controllare**
 
-I 120 cm sono una misura inventata per la prova. La prima domanda chiede di confermarli, le altre due fanno emergere ciò che manca. La valutazione resta al tecnico.
+I 120 cm sono inventati. La prima domanda chiede come verificare la larghezza. Le altre due riguardano le dimensioni, i materiali e l’uso. Nessuna delle tre attesta la sicurezza del progetto.
 
 </details>
 

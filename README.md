@@ -6,8 +6,12 @@ Vuoi scrivere un invito, controllare un preventivo o capire un avviso? Qui puoi 
 
 ## Da dove cominciare
 
+Nel libro il percorso ha tre parti. Impari a fare una richiesta, la metti alla prova nei casi quotidiani e infine lavori in autonomia. I riferimenti seguono l’edizione di 230 pagine.
+
+Usa solo dati inventati. Per le bozze scegli una chat che non possa inviare messaggi per conto tuo. La frase «Lascia a me l’invio» chiarisce lo scopo della richiesta, ma non cambia i permessi concessi al servizio.
+
 1. Se è la prima volta, apri gli [11 esempi spiegati](docs/ESEMPI.md). Il primo mostra perché una chat può suggerire un percorso quando volevi scrivere un invito.
-2. Scegli un [laboratorio](docs/CATALOGO.md). Copia il primo riquadro, leggi la risposta che ricevi e apri il confronto. Prova la seconda richiesta nella stessa chat.
+2. Scegli un [laboratorio](docs/CATALOGO.md). Copia il primo riquadro, leggi la risposta che ricevi e apri il confronto. Ogni laboratorio inizia in una chat nuova. Prova la seconda richiesta nella stessa chat.
 3. Annota il dettaglio che è cambiato nella [scheda PROVA](docs/PROVA.md). Trovi anche un esempio già svolto.
 
 **Cerchi un esercizio del libro?** Nell’[indice delle 166 richieste](docs/INDICE.md) trovi le pagine del cartaceo e i titoli da cercare sul Kindle. Le [20 risposte originali dei laboratori](docs/RISULTATI.md) sono accompagnate da una spiegazione per ciascuna prova.
@@ -16,20 +20,20 @@ Vuoi scrivere un invito, controllare un preventivo o capire un avviso? Qui puoi 
 
 | Laboratorio | Argomento nel libro | Prova svolta |
 |---|---:|---:|
-| [P001 · Un invito in due frasi](docs/CATALOGO.md#p001) | p. 84 | p. 199 |
-| [P002 · Prenotare è obbligatorio?](docs/CATALOGO.md#p002) | p. 85 | p. 200 |
-| [P003 · Lo sconto nel preventivo](docs/CATALOGO.md#p003) | p. 88 | p. 201 |
-| [P004 · A che ora parto?](docs/CATALOGO.md#p004) | p. 93 | p. 202 |
-| [P005 · Un’equazione, un passo alla volta](docs/CATALOGO.md#p005) | p. 103 | p. 203 |
-| [P006 · Chiedere un documento con cortesia](docs/CATALOGO.md#p006) | p. 113 | p. 204 |
-| [P007 · Quale offerta costa meno?](docs/CATALOGO.md#p007) | p. 127 | p. 205 |
-| [P008 · Un cartello da capire al volo](docs/CATALOGO.md#p008) | p. 160 | p. 206 |
-| [P009 · Un orario è ancora valido?](docs/CATALOGO.md#p009) | p. 172 | p. 207 |
-| [P010 · Le domande per il tecnico](docs/CATALOGO.md#p010) | p. 177 | p. 208 |
+| [P001 · Un invito in due frasi](docs/CATALOGO.md#p001) | p. 63 | p. 197 |
+| [P002 · Prenotare è obbligatorio?](docs/CATALOGO.md#p002) | p. 64 | p. 198 |
+| [P003 · Lo sconto nel preventivo](docs/CATALOGO.md#p003) | p. 67 | p. 199 |
+| [P004 · A che ora parto?](docs/CATALOGO.md#p004) | p. 102 | p. 200 |
+| [P005 · Un’equazione, un passo alla volta](docs/CATALOGO.md#p005) | p. 112 | p. 201 |
+| [P006 · Chiedere un documento con cortesia](docs/CATALOGO.md#p006) | p. 122 | p. 202 |
+| [P007 · Quale offerta costa meno?](docs/CATALOGO.md#p007) | p. 136 | p. 203 |
+| [P008 · Un cartello da capire al volo](docs/CATALOGO.md#p008) | p. 171 | p. 204 |
+| [P009 · Un orario è ancora valido?](docs/CATALOGO.md#p009) | p. 183 | p. 205 |
+| [P010 · Le domande per il tecnico](docs/CATALOGO.md#p010) | p. 189 | p. 206 |
 
 ## Etica e uso dei chatbot
 
-Nel capitolo 11, alle pagine 147–154, trovi un esercizio su due posti e tre domande di iscrizione. Prova questo caso con dati inventati.
+Nel capitolo 11, alle pagine 156–165, trovi un esercizio su due posti e tre domande di iscrizione. Prova questo caso con dati inventati.
 
 **Richiesta**
 
