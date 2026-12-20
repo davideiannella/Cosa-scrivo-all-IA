@@ -4,7 +4,7 @@
 
 ## Un invito da correggere
 
-Il metodo è a pagina 64. Questo esercizio riprende la pagina 65. Prova a individuare l’errore prima di leggere la spiegazione.
+Trovi i cinque passi a pagina 8, il primo esercizio guidato a pagina 20 e una spiegazione più ampia a pagina 64. Questo esercizio riprende la pagina 65. Prova a individuare l’errore prima di leggere la spiegazione.
 
 **Avviso della biblioteca**
 
@@ -37,6 +37,18 @@ Chi legge «dovrà» pensa di dover portare una poesia per entrare. L’avviso d
 > «Venerdì alle 17 ci vediamo nella sala al primo piano della biblioteca. Chi vuole può portare una poesia.»
 
 Ora è chiaro che si può partecipare anche senza poesia. Se avevi già inviato il messaggio con la parola «dovrà», avvisa le stesse persone della correzione.
+
+## Se le risposte sono diverse
+
+Nel [laboratorio di pagina 96](ESEMPI.md#confronto) vuoi sapere se devi prenotare e quanto paghi. Ecco come usare PROVA.
+
+| Passo | Che cosa faccio |
+|---|---|
+| **P**recisa | Voglio sapere se sabato devo prenotare e quanto costa partecipare. |
+| **R**iduci | Copio solo l’avviso di fantasia. Lascio fuori nomi e recapiti. |
+| **O**sserva | Entrambi i chatbot dicono che devo prenotare. A dice che il laboratorio è gratuito. B dice che costa 5 euro. |
+| **V**erifica | Nell’avviso leggo «Laboratorio gratuito» e «Solo il sabato è obbligatoria la prenotazione». |
+| **A**gisci | Per sabato devo prenotare e il costo è zero. Se nell’avviso mancasse il prezzo, chiederei conferma a chi organizza prima di avvisare il gruppo. |
 
 ## Diario da copiare
 

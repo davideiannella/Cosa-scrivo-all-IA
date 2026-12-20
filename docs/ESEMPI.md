@@ -221,4 +221,70 @@ Giovedì è l’ultimo giorno utile. Ripristina la frase «Consegna il modulo en
 
 </details>
 
+<a id="confronto"></a>
+
+## 12. Quando due chatbot non sono d’accordo
+
+Pagina 96 del cartaceo. Vuoi partecipare a un laboratorio sabato. Invia la stessa richiesta a due chatbot. Annota il servizio, la data e il tipo di profilo. Se preferisci fare la prova su carta, confronta le due risposte inventate qui sotto. Puoi fare la prova anche con un solo chatbot. Le risposte A e B sono esempi di fantasia.
+
+```text
+Leggi questo avviso. “Laboratorio gratuito sabato e domenica. Solo il sabato è obbligatoria la prenotazione.” Rispondi in due frasi. Posso partecipare sabato senza prenotare? Quanto pago?
+```
+
+<details>
+<summary>Confronta le due risposte e verifica il prezzo</summary>
+
+**Chatbot A · Una possibile risposta**
+
+> «Sabato devi prenotare. Il laboratorio è gratuito.»
+
+**Chatbot B · Una possibile risposta**
+
+> «Sabato devi prenotare. Il laboratorio costa 5 euro.»
+
+**Come decidi a chi credere?**
+
+Rileggi l’avviso. «Solo il sabato è obbligatoria la prenotazione» conferma che sabato devi prenotare. «Laboratorio gratuito» significa che paghi zero euro. Il chatbot A ha ragione. Il chatbot B ha inventato i 5 euro.
+
+Assegna un punto per la prenotazione corretta, uno per il prezzo corretto e uno per due frasi senza dettagli inventati. A ottiene 3 punti. B ne ottiene 1 per la prenotazione.
+
+**E se l’avviso non indica il prezzo?**
+
+Nessuna cifra è confermata. Cerca l’avviso aggiornato sul sito ufficiale o chiedi a chi organizza «Quanto costa partecipare sabato?». Per un evento reale controlla anche che la data e il luogo dell’avviso siano quelli giusti.
+
+</details>
+
+<a id="biblioteca"></a>
+
+## 13. Quando l’avviso non basta per decidere
+
+Pagina 66 del cartaceo. Vuoi partecipare all’incontro di venerdì in biblioteca. Leggi cosa potrebbe succedere se facessi la stessa domanda a due chatbot. Le due risposte sono inventate.
+
+```text
+Per l’incontro di venerdì la biblioteca scrive “I posti sono limitati. Per informazioni rivolgersi al banco prestiti”. Devo prenotare?
+```
+
+<details>
+<summary>Scopri perché nessuna delle due risposte è confermata</summary>
+
+**Chatbot A · Una possibile risposta**
+
+> «Sì, perché i posti sono limitati.»
+
+**Chatbot B · Una possibile risposta**
+
+> «No, puoi presentarti direttamente.»
+
+**Quale risposta è confermata dall’avviso?**
+
+Nessuna delle due. «I posti sono limitati» significa che i posti possono finire. L’avviso non dice se occorre prenotare. Chiedi al banco prestiti prima di dare una risposta al gruppo.
+
+**Che cosa puoi chiedere alla biblioteca?**
+
+> Buongiorno, per partecipare all’incontro di venerdì devo prenotare?
+
+Se la biblioteca risponde «Sì», chiedi come prenotare. Se risponde «No», puoi dire al gruppo che la prenotazione non serve. Finché aspetti una risposta, puoi scrivere «I posti sono limitati. Sto verificando se serve prenotare».
+
+</details>
+
 [Ora prova un laboratorio](CATALOGO.md#p001)

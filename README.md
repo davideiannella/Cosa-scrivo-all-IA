@@ -10,13 +10,17 @@ Apri il libro a pagina 20 per iniziare con un esempio. Chiediti «Che cosa vogli
 
 Nel libro il percorso ha tre parti. Impari a fare una richiesta, la metti alla prova nei casi quotidiani e infine lavori in autonomia. I riferimenti seguono l’edizione di 232 pagine.
 
-Usa solo dati inventati. Per le bozze scegli una chat che non possa inviare messaggi per conto tuo. La frase «Lascia a me l’invio» chiarisce lo scopo della richiesta, ma non cambia i permessi concessi al servizio.
+Usa solo dati inventati. Anche senza il nome, il mestiere e l’indirizzo possono far riconoscere una persona. Trovi un esempio a pagina 47. Per le bozze scegli una chat che non possa inviare messaggi per conto tuo. La frase «Lascia a me l’invio» chiarisce lo scopo della richiesta, ma non cambia i permessi concessi al servizio.
 
-1. Se è la prima volta, apri gli [11 esempi spiegati](docs/ESEMPI.md). Il primo mostra perché una chat può suggerire un percorso quando volevi scrivere un invito.
+1. Se è la prima volta, apri i [13 esempi spiegati](docs/ESEMPI.md). Il primo mostra perché una chat può suggerire un percorso quando volevi scrivere un invito.
 2. Scegli un [laboratorio](docs/CATALOGO.md). Copia la richiesta del primo riquadro, incollala nella chat e premi «Invia». Leggi la risposta e apri il confronto. Ogni laboratorio inizia in una chat nuova. Prova la seconda richiesta nella stessa chat.
 3. Annota il dettaglio che è cambiato nella [scheda PROVA](docs/PROVA.md). Trovi anche un esempio già svolto.
 
 **Cerchi un esercizio del libro?** Nell’[indice delle 168 richieste](docs/INDICE.md) trovi le pagine del cartaceo e i titoli da cercare sul Kindle. Le [20 risposte originali dei laboratori](docs/RISULTATI.md) sono accompagnate da una spiegazione per ciascuna prova.
+
+## Se due chatbot ti danno risposte diverse
+
+Uno dice che il laboratorio è gratuito. L’altro dice che costa 5 euro. Come fai a sapere chi ha ragione? [Confronta le risposte con l’avviso](docs/ESEMPI.md#confronto). Poi prova il [caso della biblioteca](docs/ESEMPI.md#biblioteca), in cui l’avviso non basta per decidere. Sono due esempi di fantasia, alle pagine 96 e 66.
 
 ## Scegli il laboratorio
 

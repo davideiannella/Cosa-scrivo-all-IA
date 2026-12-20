@@ -4,6 +4,8 @@
 
 I numeri indicano la pagina in cui trovi la richiesta nell’edizione cartacea di 232 pagine. Sul Kindle cerca il titolo della lezione. Per ogni richiesta trovi una risposta e una spiegazione. Alcune lezioni presentano più prove.
 
+Se vuoi confrontare due chatbot, prova [il laboratorio di pagina 96](ESEMPI.md#confronto) e [l’incontro in biblioteca di pagina 66](ESEMPI.md#biblioteca). I numeri nella tabella contano i riquadri con le richieste. Una stessa richiesta può avere più risposte di esempio.
+
 ## Orientamento
 
 | Pagina | Lezione | Richieste |
@@ -124,7 +126,7 @@ I numeri indicano la pagina in cui trovi la richiesta nell’edizione cartacea d
 |---:|---|---:|
 | 92 | Due chat per controllare lo stesso avviso | 1 |
 | 93 | Due chat per controllare lo stesso avviso · seconda chat | 1 |
-| 96 | Quale risposta useresti? | 1 |
+| 96 | Quando due chatbot non sono d’accordo | 1 |
 
 ## Capitolo 5 · Organizzare la giornata e fare la spesa
 
