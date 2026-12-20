@@ -225,7 +225,7 @@ Giovedì è l’ultimo giorno utile. Ripristina la frase «Consegna il modulo en
 
 ## 12. Quando due chatbot non sono d’accordo
 
-Pagina 96 del cartaceo. Vuoi partecipare a un laboratorio sabato. Invia la stessa richiesta a due chatbot. Annota il servizio, la data e il tipo di profilo. Se preferisci fare la prova su carta, confronta le due risposte inventate qui sotto. Puoi fare la prova anche con un solo chatbot. Le risposte A e B sono esempi di fantasia.
+Pagina 96 del cartaceo. Vuoi partecipare a un laboratorio sabato. Invia la stessa richiesta a due chatbot oppure confronta su carta le due risposte inventate qui sotto.
 
 ```text
 Leggi questo avviso. “Laboratorio gratuito sabato e domenica. Solo il sabato è obbligatoria la prenotazione.” Rispondi in due frasi. Posso partecipare sabato senza prenotare? Quanto pago?
@@ -242,15 +242,17 @@ Leggi questo avviso. “Laboratorio gratuito sabato e domenica. Solo il sabato �
 
 > «Sabato devi prenotare. Il laboratorio costa 5 euro.»
 
-**Come decidi a chi credere?**
+**Come controllare le risposte in cinque passi**
 
-Rileggi l’avviso. «Solo il sabato è obbligatoria la prenotazione» conferma che sabato devi prenotare. «Laboratorio gratuito» significa che paghi zero euro. Il chatbot A ha ragione. Il chatbot B ha inventato i 5 euro.
+1. **Fermati.** Non scegliere subito una delle due risposte.
+2. **Trova la differenza.** A dice «gratuito». B dice «5 euro».
+3. **Rileggi l’avviso originale.** Sabato devi prenotare. E il costo?
+4. **Cerca la parola decisiva.** «Gratuito» significa che non paghi. Ha ragione A. Il chatbot B ha inventato i 5 euro.
+5. **Chiedi conferma se hai dubbi.** Se il prezzo manca, domanda a chi organizza «Quanto costa partecipare sabato?».
 
-Assegna un punto per la prenotazione corretta, uno per il prezzo corretto e uno per due frasi senza dettagli inventati. A ottiene 3 punti. B ne ottiene 1 per la prenotazione.
+**Attenzione.** Anche due chatbot che danno la stessa risposta possono sbagliare. Controlla le informazioni importanti sulle fonti ufficiali. Se serve, rivolgiti a un professionista del settore.
 
-**E se l’avviso non indica il prezzo?**
-
-Nessuna cifra è confermata. Cerca l’avviso aggiornato sul sito ufficiale o chiedi a chi organizza «Quanto costa partecipare sabato?». Per un evento reale controlla anche che la data e il luogo dell’avviso siano quelli giusti.
+Per approfondire, leggi le [sette regole di AGCOM per riconoscere la disinformazione](https://www.agcom.it/disinformazione).
 
 </details>
 
@@ -277,13 +279,40 @@ Per l’incontro di venerdì la biblioteca scrive “I posti sono limitati. Per 
 
 **Quale risposta è confermata dall’avviso?**
 
-Nessuna delle due. «I posti sono limitati» significa che i posti possono finire. L’avviso non dice se occorre prenotare. Chiedi al banco prestiti prima di dare una risposta al gruppo.
+Nessuna delle due. «I posti sono limitati» significa che i posti possono finire. L’avviso non dice se occorre prenotare. Per avere conferma, chiedi al banco prestiti.
 
 **Che cosa puoi chiedere alla biblioteca?**
 
 > Buongiorno, per partecipare all’incontro di venerdì devo prenotare?
 
-Se la biblioteca risponde «Sì», chiedi come prenotare. Se risponde «No», puoi dire al gruppo che la prenotazione non serve. Finché aspetti una risposta, puoi scrivere «I posti sono limitati. Sto verificando se serve prenotare».
+Se la biblioteca risponde «Sì», chiedi come prenotare. Se risponde «No», puoi dire al gruppo che la prenotazione non serve. In attesa della risposta, puoi scrivere agli amici che verranno con te «I posti sono limitati. Sto verificando se serve prenotare».
+
+</details>
+
+<a id="museo"></a>
+
+## 14. Due chatbot sono d’accordo
+
+Pagina 68 del cartaceo. Due chatbot ti dicono «La mostra temporanea è gratis la seconda domenica del mese». Potrebbero aver capito male lo stesso avviso del museo. Come puoi controllare? Le risposte sono simulate. Copia questa richiesta in ciascuna chat oppure fai la prova su carta.
+
+```text
+Il museo scrive “Ingresso gratuito la prima domenica di ogni mese, esclusivamente per la collezione permanente”. Posso visitare gratis la mostra temporanea la seconda domenica del mese? Usa soltanto questo testo e indica che cosa manca.
+```
+
+<details>
+<summary>Controlla se puoi visitare la mostra gratis</summary>
+
+**Che cosa controllare**
+
+Rileggi l’avviso del museo. In quale domenica si entra gratis? Quali opere puoi vedere gratis? L’avviso dice quanto costa visitare la mostra temporanea?
+
+**Una possibile risposta**
+
+> «La visita gratuita indicata nell’avviso riguarda la prima domenica e solo la collezione permanente. Per la mostra temporanea della seconda domenica il prezzo non è indicato.»
+
+**Prima di andare al museo**
+
+L’avviso parla della prima domenica e della collezione permanente. Tu vuoi vedere la mostra temporanea la seconda domenica. Anche se i due chatbot dicono che è gratis, il prezzo resta da verificare. Chiedi al museo «Quanto costa visitare la mostra temporanea la seconda domenica del mese?»
 
 </details>
 

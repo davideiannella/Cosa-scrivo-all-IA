@@ -12,15 +12,21 @@ Nel libro il percorso ha tre parti. Impari a fare una richiesta, la metti alla p
 
 Usa solo dati inventati. Anche senza il nome, il mestiere e l’indirizzo possono far riconoscere una persona. Trovi un esempio a pagina 47. Per le bozze scegli una chat che non possa inviare messaggi per conto tuo. La frase «Lascia a me l’invio» chiarisce lo scopo della richiesta, ma non cambia i permessi concessi al servizio.
 
-1. Se è la prima volta, apri i [13 esempi spiegati](docs/ESEMPI.md). Il primo mostra perché una chat può suggerire un percorso quando volevi scrivere un invito.
+1. Se è la prima volta, apri i [14 esempi spiegati](docs/ESEMPI.md). Il primo mostra perché una chat può suggerire un percorso quando volevi scrivere un invito.
 2. Scegli un [laboratorio](docs/CATALOGO.md). Copia la richiesta del primo riquadro, incollala nella chat e premi «Invia». Leggi la risposta e apri il confronto. Ogni laboratorio inizia in una chat nuova. Prova la seconda richiesta nella stessa chat.
 3. Annota il dettaglio che è cambiato nella [scheda PROVA](docs/PROVA.md). Trovi anche un esempio già svolto.
 
 **Cerchi un esercizio del libro?** Nell’[indice delle 168 richieste](docs/INDICE.md) trovi le pagine del cartaceo e i titoli da cercare sul Kindle. Le [20 risposte originali dei laboratori](docs/RISULTATI.md) sono accompagnate da una spiegazione per ciascuna prova.
 
-## Se due chatbot ti danno risposte diverse
+## Come controlli le risposte di due chatbot?
 
-Uno dice che il laboratorio è gratuito. L’altro dice che costa 5 euro. Come fai a sapere chi ha ragione? [Confronta le risposte con l’avviso](docs/ESEMPI.md#confronto). Poi prova il [caso della biblioteca](docs/ESEMPI.md#biblioteca), in cui l’avviso non basta per decidere. Sono due esempi di fantasia, alle pagine 96 e 66.
+Uno dice che il laboratorio è gratuito. L’altro dice che costa 5 euro. Come fai a sapere chi ha ragione? Prova i tre casi del libro. Le risposte sono inventate per l’esercizio.
+
+- **Pagina 96** · [Il laboratorio](docs/ESEMPI.md#confronto). Verifica il prezzo in cinque passi.
+- **Pagina 66** · [La biblioteca](docs/ESEMPI.md#biblioteca). L’avviso non dice se occorre prenotare. Scrivi la domanda da fare al banco prestiti.
+- **Pagina 68** · [Il museo](docs/ESEMPI.md#museo). Le due chat sono d’accordo. Controlla se l’avviso conferma la loro risposta.
+
+**Attenzione.** Anche due chatbot che danno la stessa risposta possono sbagliare. Controlla le informazioni importanti sulle fonti ufficiali. Se serve, rivolgiti a un professionista del settore.
 
 ## Scegli il laboratorio
 

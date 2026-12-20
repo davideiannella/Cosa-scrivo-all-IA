@@ -40,7 +40,7 @@ Ora è chiaro che si può partecipare anche senza poesia. Se avevi già inviato 
 
 ## Se le risposte sono diverse
 
-Nel [laboratorio di pagina 96](ESEMPI.md#confronto) vuoi sapere se devi prenotare e quanto paghi. Ecco come usare PROVA.
+Nel [caso di pagina 96](ESEMPI.md#confronto) un chatbot ti dice che il laboratorio è gratuito e l’altro che costa 5 euro. Puoi usare la scheda PROVA per annotare come hai controllato il prezzo.
 
 | Passo | Che cosa faccio |
 |---|---|
@@ -49,6 +49,10 @@ Nel [laboratorio di pagina 96](ESEMPI.md#confronto) vuoi sapere se devi prenotar
 | **O**sserva | Entrambi i chatbot dicono che devo prenotare. A dice che il laboratorio è gratuito. B dice che costa 5 euro. |
 | **V**erifica | Nell’avviso leggo «Laboratorio gratuito» e «Solo il sabato è obbligatoria la prenotazione». |
 | **A**gisci | Per sabato devo prenotare e il costo è zero. Se nell’avviso mancasse il prezzo, chiederei conferma a chi organizza prima di avvisare il gruppo. |
+
+Quando arrivi a **V · Verifica**, prova anche a togliere la parola «gratuito» dall’avviso. Quanto costa ora il laboratorio? Il prezzo è sconosciuto. Prima di avvisare il gruppo, chiedi a chi organizza «Quanto costa partecipare sabato?».
+
+**Attenzione.** Due chatbot possono dare la stessa risposta sbagliata. Per esercitarti, [controlla l’avviso del museo](ESEMPI.md#museo).
 
 ## Diario da copiare
 

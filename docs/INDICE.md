@@ -4,7 +4,15 @@
 
 I numeri indicano la pagina in cui trovi la richiesta nell’edizione cartacea di 232 pagine. Sul Kindle cerca il titolo della lezione. Per ogni richiesta trovi una risposta e una spiegazione. Alcune lezioni presentano più prove.
 
-Se vuoi confrontare due chatbot, prova [il laboratorio di pagina 96](ESEMPI.md#confronto) e [l’incontro in biblioteca di pagina 66](ESEMPI.md#biblioteca). I numeri nella tabella contano i riquadri con le richieste. Una stessa richiesta può avere più risposte di esempio.
+## Confrontare due risposte
+
+| Pagina | Che cosa puoi fare |
+|---:|---|
+| 66 | [Chiedere conferma quando manca un’informazione](ESEMPI.md#biblioteca) |
+| 68 | [Verificare due risposte uguali](ESEMPI.md#museo) |
+| 96 | [Controllare due risposte diverse in cinque passi](ESEMPI.md#confronto) |
+
+Nelle tabelle che seguono, i numeri nella colonna «Richieste» contano i riquadri con le richieste. Una stessa richiesta può avere più risposte di esempio.
 
 ## Orientamento
 
