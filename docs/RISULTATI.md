@@ -1,6 +1,6 @@
 # Risultati delle prove P001–P010
 
-Il 19 dicembre 2026 un agente IA di ChatGPT ha svolto una volta ciascun prompt e la relativa variante, con i criteri di controllo visibili. Le risposte documentano questa prova. Non misurano le prestazioni dei quattro chatbot.
+Il 19 dicembre 2026 un agente di IA ha svolto una volta ciascun prompt e la relativa variante, con i criteri di controllo visibili. Le risposte documentano questa prova. Non misurano le prestazioni di tutti i chatbot.
 
 [Catalogo dei prompt](CATALOGO.md)
 
