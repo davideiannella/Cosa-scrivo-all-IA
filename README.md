@@ -28,6 +28,10 @@ Uno dice che il laboratorio è gratuito. L’altro dice che costa 5 euro. Come f
 
 **Attenzione.** Anche due chatbot che danno la stessa risposta possono sbagliare. Controlla le informazioni importanti sulle fonti ufficiali. Se serve, rivolgiti a un professionista del settore.
 
+## Dove trovi le fonti originali?
+
+Apri [la guida italiana ai quattro documenti di pagina 223](docs/FONTI.md). Puoi partire da una domanda su errori, scuola, etica o salute. Ogni scheda rimanda all’ente che ha pubblicato il documento. Per la guida UNESCO sulla scuola trovi anche il testo in italiano.
+
 ## Scegli il laboratorio
 
 | Laboratorio | Argomento nel libro | Prova svolta |
