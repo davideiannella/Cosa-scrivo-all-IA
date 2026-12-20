@@ -19,7 +19,7 @@ Puoi anche fare tutto su carta. Copri la soluzione, scrivi la tua e confronta i 
 | [P009 · Un orario è ancora valido?](#p009) | p. 172 | p. 207 |
 | [P010 · Le domande per il tecnico](#p010) | p. 177 | p. 208 |
 
-I testi da copiare sono pensati per esercitarti. Per alcune varianti abbiamo tolto il risultato dalla domanda o reso più chiaro il compito. Le risposte di confronto provengono dalle [prove del 19 dicembre 2026](RISULTATI.md), dove trovi le formulazioni usate quel giorno.
+I testi da copiare sono pensati per esercitarti. In alcune richieste abbiamo tolto il risultato dalla domanda o reso più chiaro il compito. Le risposte di confronto provengono dalle [prove del 19 dicembre 2026](RISULTATI.md), dove trovi le formulazioni usate quel giorno.
 
 ## P001
 
@@ -297,7 +297,7 @@ Argomento a pagina 127 · Prova svolta a pagina 205
 **Prima richiesta**
 
 ```text
-Confronta per 12 mesi A a 12 euro mensili più 30 di attivazione e B a 15 mensili senza attivazione. Mostra il costo totale e il mese di pareggio.
+L’offerta A costa 12 euro al mese più 30 euro di attivazione. L’offerta B costa 15 euro al mese senza costi di attivazione. Confronta la spesa per 12 mesi. Dopo quanti mesi avrò speso la stessa cifra con entrambe?
 ```
 
 <details>
