@@ -4,6 +4,8 @@
 
 I numeri indicano la pagina in cui trovi la richiesta nell’edizione cartacea di 232 pagine. Sul Kindle cerca il titolo della lezione. Per ogni richiesta trovi una risposta e una spiegazione. Alcune lezioni presentano più prove.
 
+A pagina 65 puoi esercitarti con [l’invito della biblioteca](ESEMPI.md#poesia). Cerca l’errore nel riquadro «Una possibile risposta da correggere».
+
 ## Confrontare due risposte
 
 | Pagina | Che cosa puoi fare |
@@ -26,7 +28,7 @@ Nelle tabelle che seguono, i numeri nella colonna «Richieste» contano i riquad
 |---:|---|---:|
 | 12 | Quale strumento ti serve davvero? | 1 |
 | 17 | Il primo messaggio, dalla domanda al controllo | 1 |
-| 20 | Qui iniziano gli esercizi | 1 |
+| 20 | Il primo esercizio guidato con il metodo PROVA | 1 |
 
 ## Capitolo 1 · Dal pensiero al primo messaggio
 
@@ -200,6 +202,10 @@ Nelle tabelle che seguono, i numeri nella colonna «Richieste» contano i riquad
 | 145 | Prepara lo stesso punto di partenza | 1 |
 | 150 | Quanto lavoro resta da fare? | 1 |
 | 151 | Scegli in base a quello che devi fare | 1 |
+
+A pagina 149 ripeti la richiesta di pagina 145 in due chat. L’indice la conta una sola volta.
+
+**Attenzione** · Anche con 5 punti su 5 può esserci un dettaglio inventato. Se il messaggio dice «La partecipazione è gratuita», dove lo trovi nella nota degli organizzatori? La nota non parla del prezzo. Togli la frase o chiedi conferma prima di inviare l’avviso.
 
 ## Capitolo 10 · Quando fermarti e chiedere a una persona
 

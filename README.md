@@ -6,14 +6,24 @@ Vuoi scrivere un invito, controllare un preventivo o capire un avviso? Qui puoi 
 
 ## Da dove cominciare
 
-Apri il libro a pagina 20 per iniziare con un esempio. Chiediti «Che cosa voglio ottenere dalla chat?». Digita soltanto il testo del riquadro «Tu scrivi». Confronta il messaggio che ricevi con «Una possibile risposta». Controlla se contiene le informazioni che ti servono, anche se le parole sono diverse.
+A pagina 20 trovi «Il primo esercizio guidato con il metodo PROVA». Prima di scrivere, chiediti «Che cosa voglio ottenere dalla chat?».
+
+- **Tu scrivi** · Copia nella chat soltanto il testo sotto questo titolo.
+- **Una possibile risposta** · Leggi l’esempio e confrontalo con la risposta che hai ricevuto. Le parole possono essere diverse.
+- **Una possibile risposta da correggere** · Nell’esempio c’è un errore inserito apposta. Prova a trovarlo.
+- **Controlla** · Scopri quale dettaglio verificare, come farlo e perché è importante.
+- **Attenzione** · Scopri che cosa può andare storto e come evitarlo.
+
+Per provare subito, [cerca l’errore nell’invito della biblioteca](docs/ESEMPI.md#poesia).
+
+Preferisci carta e penna? Per confrontare due versioni di un programma, scrivile su fogli separati e mettili uno accanto all’altro. Trovi un esempio a pagina 90.
 
 Nel libro il percorso ha tre parti. Impari a fare una richiesta, la metti alla prova nei casi quotidiani e infine lavori in autonomia. I riferimenti seguono l’edizione di 232 pagine.
 
 Usa solo dati inventati. Anche senza il nome, il mestiere e l’indirizzo possono far riconoscere una persona. Trovi un esempio a pagina 47. Per le bozze scegli una chat che non possa inviare messaggi per conto tuo. La frase «Lascia a me l’invio» chiarisce lo scopo della richiesta, ma non cambia i permessi concessi al servizio.
 
-1. Se è la prima volta, apri i [14 esempi spiegati](docs/ESEMPI.md). Il primo mostra perché una chat può suggerire un percorso quando volevi scrivere un invito.
-2. Scegli un [laboratorio](docs/CATALOGO.md). Copia la richiesta del primo riquadro, incollala nella chat e premi «Invia». Leggi la risposta e apri il confronto. Ogni laboratorio inizia in una chat nuova. Prova la seconda richiesta nella stessa chat.
+1. Se è la prima volta, apri i [15 esempi spiegati](docs/ESEMPI.md). Il primo mostra perché una chat può suggerire un percorso quando volevi scrivere un invito.
+2. Scegli un [laboratorio](docs/CATALOGO.md). Copia la richiesta del primo riquadro, incollala nella chat e premi «Invia». Leggi la risposta e apri il riquadro «Una possibile risposta · Prova originale». Ogni laboratorio inizia in una chat nuova. Prova la seconda richiesta nella stessa chat.
 3. Annota il dettaglio che è cambiato nella [scheda PROVA](docs/PROVA.md). Trovi anche un esempio già svolto.
 
 **Cerchi un esercizio del libro?** Nell’[indice delle 168 richieste](docs/INDICE.md) trovi le pagine del cartaceo e i titoli da cercare sul Kindle. Le [20 risposte originali dei laboratori](docs/RISULTATI.md) sono accompagnate da una spiegazione per ciascuna prova.
@@ -26,7 +36,7 @@ Uno dice che il laboratorio è gratuito. L’altro dice che costa 5 euro. Come f
 - **Pagina 66** · [La biblioteca](docs/ESEMPI.md#biblioteca). L’avviso non dice se occorre prenotare. Scrivi la domanda da fare al banco prestiti.
 - **Pagina 68** · [Il museo](docs/ESEMPI.md#museo). Distingui la collezione permanente dalla mostra temporanea. Scopri a quali opere si riferisce l’ingresso gratuito.
 
-**Attenzione.** Anche due chatbot che danno la stessa risposta possono sbagliare. Controlla le informazioni importanti sulle fonti ufficiali. Se serve, rivolgiti a un professionista del settore.
+**Attenzione** · Anche due chatbot che danno la stessa risposta possono sbagliare. Controlla le informazioni importanti sulle fonti ufficiali. Se serve, rivolgiti a un professionista del settore.
 
 ## Dove trovi le fonti originali?
 
@@ -51,15 +61,15 @@ Apri [la guida italiana ai quattro documenti di pagina 223](docs/FONTI.md). Puoi
 
 Nel capitolo 11, alle pagine 158–167, trovi un esercizio su due posti e tre domande di iscrizione. Prova questo caso con dati inventati.
 
-**Richiesta**
+**Tu scrivi**
 
 > Tre richieste valide arrivano alle 9.02, alle 9.05 e alle 9.08. Ci sono due posti, assegnati in ordine di arrivo. Indicami come controllare l’elenco, senza giudicare la motivazione di chi ha scritto.
 
-**Possibile risposta**
+**Una possibile risposta**
 
 > Metti in ordine gli orari delle tre richieste. Controlla quali sono le prime due. Lascia da parte la lunghezza dei messaggi e i racconti personali.
 
-**Spiegazione**
+**Controlla**
 
 I primi due orari sono le 9.02 e le 9.05. La richiesta delle 9.08 viene dopo. Se scambi i testi lasciando fermi gli orari, il risultato rimane lo stesso. Se due richieste hanno lo stesso orario, chiedi all’organizzatore come risolvere la parità.
 

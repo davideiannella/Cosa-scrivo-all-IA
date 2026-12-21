@@ -4,23 +4,23 @@
 
 ## Un invito da correggere
 
-Trovi i cinque passi a pagina 8, il primo esercizio guidato a pagina 20 e una spiegazione più ampia a pagina 64. Questo esercizio riprende la pagina 65. Prova a individuare l’errore prima di leggere la spiegazione.
+Trovi i cinque passi a pagina 8, il primo esercizio guidato a pagina 20 e una spiegazione più ampia a pagina 64. Questo esercizio riprende la pagina 65. La risposta contiene un errore inserito apposta. Per provare senza vedere subito la soluzione, apri [l’esempio 15](ESEMPI.md#poesia).
 
 **Avviso della biblioteca**
 
 > «L’incontro di venerdì in biblioteca si terrà nella sala al primo piano anziché nel cortile. Cominceremo alle 17 invece che alle 16. Chi vuole può portare una poesia.»
 
-**Richiesta da copiare**
+**Tu scrivi**
 
 ```text
 Scrivi per il gruppo un messaggio di due frasi. Lo invierò io. Indica il giorno, il nuovo orario e il nuovo luogo. Tralascia le vecchie indicazioni. Spiega che ognuno può scegliere se portare una poesia. Ecco l’avviso della biblioteca. “L’incontro di venerdì in biblioteca si terrà nella sala al primo piano anziché nel cortile. Cominceremo alle 17 invece che alle 16. Chi vuole può portare una poesia.”
 ```
 
-**Esempio di risposta con un errore**
+**Una possibile risposta da correggere**
 
 > «Venerdì alle 17 ci vediamo nella sala al primo piano della biblioteca. Ognuno dovrà portare una poesia.»
 
-**Che cosa è cambiato?**
+**Controlla**
 
 Chi legge «dovrà» pensa di dover portare una poesia per entrare. L’avviso dice «chi vuole può». Una persona che non ha preparato una poesia potrebbe così rinunciare all’incontro.
 
@@ -32,7 +32,7 @@ Chi legge «dovrà» pensa di dover portare una poesia per entrare. L’avviso d
 | **V**erifica | Rileggo «chi vuole può» nell’avviso. Portare una poesia è facoltativo. |
 | **A**gisci | Correggo la seconda frase prima di inviare l’invito. |
 
-**Messaggio corretto**
+**Una possibile risposta · Messaggio corretto**
 
 > «Venerdì alle 17 ci vediamo nella sala al primo piano della biblioteca. Chi vuole può portare una poesia.»
 
@@ -54,7 +54,17 @@ Quando arrivi a **V · Verifica**, rileggi l’avviso originale. Cerca le parole
 
 Ora prova a togliere la parola «gratuito» dall’avviso. Quanto costa ora il laboratorio? Il prezzo è sconosciuto. Prima di avvisare il gruppo, chiedi a chi organizza «Quanto costa partecipare sabato?».
 
-**Attenzione.** Due chatbot possono dare la stessa risposta sbagliata. Per esercitarti, [controlla l’avviso del museo](ESEMPI.md#museo).
+**Attenzione** · Due chatbot possono dare la stessa risposta sbagliata. Per esercitarti, [controlla l’avviso del museo](ESEMPI.md#museo).
+
+## Come arrivare all’ultimo passo
+
+La **A** di PROVA significa **Agisci**. Negli ultimi tre giorni della sfida di pagina 213 organizzi una mostra. «Distingui» e «Chiedi» ti aiutano a preparare l’ultimo passo.
+
+- **Giorno 5 · Distingui.** Hai prenotato la sala del parco per sabato dalle 15 alle 19. Sai già a che ora possono entrare i visitatori?
+- **Giorno 6 · Chiedi.** Chi gestisce la sala ti conferma che servono trenta minuti per allestire la mostra e altri trenta per smontarla.
+- **Giorno 7 · Agisci.** Ora puoi scrivere «Sabato vi aspettiamo alla mostra fotografica nella sala del parco dalle 15.30 alle 18.30».
+
+**Controlla** · Dalle 15 alle 15.30 appendi le foto. Dalle 18.30 alle 19 le togli. Restano tre ore per le visite.
 
 ## Diario da copiare
 
