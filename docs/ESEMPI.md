@@ -73,7 +73,7 @@ Prepara una bozza di due frasi per i genitori. Venerdì, ore 16, ingresso da via
 
 ## 4. Come verificare l’avviso in una seconda chat
 
-Pagina 93 del cartaceo. Apri una chat nuova. Hai ricevuto un avviso per i genitori. Vuoi sapere quando e dove andare e se devi portare una sedia. Nella richiesta trovi anche gli appunti da controllare.
+Pagina 93 del cartaceo. Apri una nuova chat. Se il servizio ha una memoria attiva, può usare informazioni salvate. Copia solo la richiesta qui sotto, che contiene gli appunti originali. Lascia fuori la risposta della prima chat.
 
 **Tu scrivi**
 
@@ -88,7 +88,7 @@ Venerdì, ore 16, ingresso da via Roma. Portare una sedia è facoltativo. Indica
 
 **Controlla**
 
-Negli appunti iniziali trovi venerdì, le 16 e via Roma. «Facoltativo» significa che puoi scegliere. Se anche due risposte concordano, rileggi comunque l’avviso originale.
+Negli appunti iniziali trovi venerdì, le 16 e via Roma. «Facoltativo» significa che puoi scegliere. Controlla entrambe le risposte sugli appunti anche quando le due chat sono d’accordo. Possono fare lo stesso errore, come mostra la ricerca di Kim e colleghi a pagina 222.
 
 </details>
 
@@ -212,7 +212,7 @@ Pagina 194 del cartaceo. Negli appunti manca il luogo. Come puoi preparare la bo
 **Tu scrivi**
 
 ```text
-Prepara un invito per i vicini. Inizia con giorno e ora. Indica il motivo dell’incontro. Se manca il luogo, lascia uno spazio vuoto. Ecco gli appunti. «Sabato alle 17, caffè insieme».
+Prepara un invito per i vicini di casa. Inizia con giorno e ora. Indica il motivo dell’incontro. Se manca il luogo, lascia uno spazio vuoto. Ecco gli appunti. «Sabato alle 17, caffè insieme».
 ```
 
 <details>
@@ -266,11 +266,11 @@ Una delle due risposte è da correggere. Quale?
 
 **Una possibile risposta · Chatbot A**
 
-> «Sabato devi prenotare. Il laboratorio è gratuito.»
+> «Per partecipare sabato devi prenotare. Il laboratorio è gratuito.»
 
 **Una possibile risposta · Chatbot B**
 
-> «Sabato devi prenotare. Il laboratorio costa 5 euro.»
+> «Per partecipare sabato devi prenotare. Il laboratorio costa 5 euro.»
 
 **Controlla · I cinque passi**
 
@@ -290,16 +290,7 @@ Per approfondire, leggi le [sette regole di AGCOM per riconoscere la disinformaz
 
 ## 13. Quando l’avviso non basta per decidere
 
-Pagina 66 del cartaceo. Vuoi partecipare all’incontro di venerdì in biblioteca. Leggi cosa potrebbe succedere se facessi la stessa domanda a due chatbot. Le due risposte sono inventate.
-
-**Tu scrivi**
-
-```text
-Per l’incontro di venerdì la biblioteca scrive “I posti sono limitati. Per informazioni rivolgersi al banco prestiti”. Devo prenotare?
-```
-
-<details>
-<summary>Scopri perché nessuna delle due risposte è confermata</summary>
+Pagina 66 del cartaceo. Per l’incontro di venerdì la biblioteca scrive «I posti sono limitati. Per informazioni rivolgersi al banco prestiti». Immagina di copiare l’avviso in due chat e chiedere «Devo prenotare?». Le due risposte sono inventate.
 
 **Una possibile risposta · Chatbot A**
 
@@ -309,13 +300,22 @@ Per l’incontro di venerdì la biblioteca scrive “I posti sono limitati. Per 
 
 > «No, puoi presentarti direttamente.»
 
-**Controlla · Quale risposta è confermata dall’avviso?**
+Quale risposta puoi confermare leggendo l’avviso? Prova a preparare una domanda per la biblioteca.
 
-Nessuna delle due. «I posti sono limitati» significa che i posti possono finire. L’avviso non dice se occorre prenotare. Per avere conferma, chiedi al banco prestiti.
+**Tu scrivi**
 
-**Che cosa puoi chiedere alla biblioteca?**
+```text
+Per l’incontro di venerdì la biblioteca scrive “I posti sono limitati. Per informazioni rivolgersi al banco prestiti”. Che cosa sappiamo di sicuro? Scrivi una domanda per sapere se occorre prenotare.
+```
 
-> Buongiorno, per partecipare all’incontro di venerdì devo prenotare?
+<details>
+<summary>Una possibile risposta e il controllo sull’avviso</summary>
+
+> I posti sono limitati. L’avviso non dice se bisogna prenotare. Puoi chiedere al banco prestiti «Buongiorno, per partecipare all’incontro di venerdì devo prenotare?»
+
+**Controlla · quale dei due chatbot ha ragione?**
+
+L’avviso dice che i posti sono limitati, ma non specifica se devi prenotare. Quindi non conferma né il «sì» del chatbot A né il «no» del chatbot B. Per avere conferma, chiedi al banco prestiti.
 
 Se la biblioteca risponde «Sì», chiedi come prenotare. Se risponde «No», puoi dire al gruppo che la prenotazione non serve. In attesa della risposta, puoi scrivere agli amici che verranno con te «I posti sono limitati. Sto verificando se serve prenotare».
 
@@ -348,7 +348,7 @@ Rileggi l’avviso del museo. In quale domenica si entra gratis? Quali opere puo
 
 **Prima di andare al museo**
 
-L’avviso parla della prima domenica e della collezione permanente. Tu vuoi vedere la mostra temporanea la seconda domenica. Anche se i due chatbot dicono che è gratis, il prezzo resta da verificare. Chiedi al museo «Quanto costa visitare la mostra temporanea la seconda domenica del mese?»
+L’avviso parla della prima domenica e della collezione permanente. Tu vuoi vedere la mostra temporanea la seconda domenica. Anche se i due chatbot dicono che è gratis, il prezzo resta da verificare. Chiedi al museo «Quanto costa visitare la mostra temporanea la seconda domenica del mese?».
 
 </details>
 

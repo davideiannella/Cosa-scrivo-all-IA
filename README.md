@@ -1,6 +1,6 @@
 # Cosa scrivo all’IA?
 
-Esercizi per i lettori del manuale di **Davide Iannella** · Aggiornati il 21 dicembre 2026
+Esercizi per i lettori del manuale di **Davide Iannella** · Aggiornati il 22 dicembre 2026
 
 Vuoi scrivere un invito, controllare un preventivo o capire un avviso? Qui puoi provare una richiesta, leggere una possibile risposta e scoprire come verificarla. Puoi usare la chat che preferisci oppure carta e penna.
 
@@ -9,7 +9,7 @@ Vuoi scrivere un invito, controllare un preventivo o capire un avviso? Qui puoi 
 A pagina 20 trovi «Il primo esercizio guidato con il metodo PROVA». Prima di scrivere, chiediti «Che cosa voglio ottenere dalla chat?».
 
 - **Tu scrivi** · Copia nella chat soltanto il testo sotto questo titolo.
-- **Una possibile risposta** · Leggi l’esempio e confrontalo con la risposta che hai ricevuto. Le parole possono essere diverse.
+- **Una possibile risposta** · È un esempio da verificare. Nei confronti, leggi tutte le risposte e cerca tu gli errori.
 - **Una possibile risposta da correggere** · Nell’esempio c’è un errore inserito apposta. Prova a trovarlo.
 - **Controlla** · Scopri quale dettaglio verificare, come farlo e perché è importante.
 - **Attenzione** · Scopri che cosa può andare storto e come evitarlo.
@@ -23,10 +23,12 @@ Nel libro il percorso ha tre parti. Impari a fare una richiesta, la metti alla p
 Usa solo dati inventati. Anche senza il nome, il mestiere e l’indirizzo possono far riconoscere una persona. Trovi un esempio a pagina 47. Per le bozze scegli una chat che non possa inviare messaggi per conto tuo. La frase «Lascia a me l’invio» chiarisce lo scopo della richiesta, ma non cambia i permessi concessi al servizio.
 
 1. Se è la prima volta, apri i [15 esempi spiegati](docs/ESEMPI.md). Il primo mostra perché una chat può suggerire un percorso quando volevi scrivere un invito.
-2. Scegli un [laboratorio](docs/CATALOGO.md). Copia la richiesta del primo riquadro, incollala nella chat e premi «Invia». Leggi la risposta e apri il riquadro «Una possibile risposta · Prova originale». Ogni laboratorio inizia in una chat nuova. Prova la seconda richiesta nella stessa chat.
+2. Scegli un [laboratorio](docs/CATALOGO.md). Copia la prima richiesta, apri una nuova chat, incollala e premi «Invia». Leggi la risposta. Torna al catalogo, copia la seconda richiesta e inviala nella stessa chat. Verifica i dati e decidi che cosa correggere. Poi apri i due riquadri «Una possibile risposta» per confrontare i risultati.
 3. Annota il dettaglio che è cambiato nella [scheda PROVA](docs/PROVA.md). Trovi anche un esempio già svolto.
 
-**Cerchi un esercizio del libro?** Nell’[indice delle 168 richieste](docs/INDICE.md) trovi le pagine del cartaceo e i titoli da cercare sul Kindle. Le [20 risposte originali dei laboratori](docs/RISULTATI.md) sono accompagnate da una spiegazione per ciascuna prova.
+**Cerchi un esercizio del libro?** Nell’[indice dei 169 riquadri «Tu scrivi»](docs/INDICE.md) trovi le pagine del cartaceo e i titoli da cercare sul Kindle. Le richieste distinte sono **168**. La stessa richiesta sulla passeggiata fotografica compare alle pagine 145 e 149.
+
+Per leggere le richieste usate dall’agente il 19 dicembre 2026 e le sue 20 risposte, apri le [prove originali dei laboratori](docs/RISULTATI.md). Per valutare i tuoi progressi, fai il test a pagina 214 e poi [controlla come assegnare i punti](docs/PROVA.md#test-finale).
 
 ## Come controlli le risposte di due chatbot?
 
@@ -41,6 +43,8 @@ Uno dice che il laboratorio è gratuito. L’altro dice che costa 5 euro. Come f
 ## Dove trovi le fonti originali?
 
 Apri [la guida italiana ai quattro documenti di pagina 223](docs/FONTI.md). Puoi partire da una domanda su errori, scuola, etica o salute. Ogni scheda rimanda all’ente che ha pubblicato il documento. Per la guida UNESCO sulla scuola trovi anche il testo in italiano.
+
+A pagina 222 trovi sei studi in inglese. Uno riguarda il caso di pagina 178, [quando la chat ti dà ragione](docs/FONTI.md#pagina-178).
 
 ## Scegli il laboratorio
 
@@ -83,4 +87,4 @@ Per proporre un nuovo esercizio o segnalare un errore, [apri una segnalazione](h
 
 ## Altri libri dell’autore
 
-[100 progetti di informatica pratica](https://github.com/davideiannella/100-progetti-informatica-pratica) raccoglie codice, test e istruzioni per cento laboratori di informatica.
+[100 Progetti di Informatica Pratica](https://github.com/davideiannella/100-progetti-informatica-pratica) raccoglie codice, test e istruzioni per cento laboratori di informatica.

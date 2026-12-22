@@ -1,12 +1,14 @@
 # Le quattro fonti di pagina 223
 
-Qui trovi gli approfondimenti di *Cosa scrivo all’IA?* di Davide Iannella. Scegli la domanda che ti interessa e apri il collegamento sotto la domanda. I documenti originali sono in inglese. Per la scuola trovi anche una versione in italiano.
+*Cosa scrivo all’IA?* di Davide Iannella · Prima edizione · Guida aggiornata il 22 dicembre 2026
+
+Scegli una domanda e apri il collegamento corrispondente. I documenti originali sono in inglese. Per la scuola trovi anche una versione in italiano.
 
 ## 1. Perché la chat può inventare un’informazione?
 
 Apri il [documento del NIST sui rischi dell’IA generativa, in inglese](https://doi.org/10.6028/NIST.AI.600-1). Cerca la sezione 2.2, intitolata *Confabulation*. Descrive come un sistema possa presentare con sicurezza un’informazione falsa. Per i pregiudizi vai alla sezione 2.6. La sezione 2.7 riguarda il rapporto tra persone e IA, compreso il rischio di fidarsi troppo. La 2.9 riguarda la sicurezza delle informazioni.
 
-**Nel libro** · Pagine 72 e 219.  
+**Nel libro** · Pagine 67 e 72. A pagina 219 cerca la fonte [3]. Trovi il riferimento completo a pagina 223.  
 **Documento** · NIST, *Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile*, 2024. DOI 10.6028/NIST.AI.600-1.
 
 ## 2. Come può uno studente usare l’IA senza rinunciare a ragionare?
@@ -40,6 +42,14 @@ Apri il [comunicato dell’Organizzazione mondiale della sanità, in inglese](ht
 
 ---
 
-Se un collegamento cambia, cerca il titolo nel sito dell’ente indicato. Per i primi due documenti puoi anche digitare `doi.org/` seguito dal codice DOI, senza spazi.
+<a id="pagina-178"></a>
+
+## Per approfondire il caso di pagina 178
+
+**Quando la chat ti dà ragione** · Se un’amica non risponde, il suo silenzio basta a dimostrare che è arrabbiata? Una chat può assecondare la tua ipotesi anche quando mancano le prove. A pagina 222 trovi lo [studio di Sharma e colleghi, in inglese](https://arxiv.org/abs/2310.13548), *Towards Understanding Sycophancy in Language Models* (2023, versione 4 del 2025).
+
+---
+
+Se un collegamento cambia, cerca il titolo nel sito dell’ente indicato. Per il documento NIST e la guida UNESCO sulla scuola puoi anche digitare `doi.org/` seguito dal codice DOI, senza spazi.
 
 [Torna alla guida per i lettori](../README.md) · [Vai agli esempi](ESEMPI.md)

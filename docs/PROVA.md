@@ -44,9 +44,9 @@ Nel [caso di pagina 96](ESEMPI.md#confronto) un chatbot ti dice che il laborator
 
 | Passo | Che cosa faccio |
 |---|---|
-| **P**recisa | Voglio sapere se sabato devo prenotare e quanto costa partecipare. |
+| **P**recisa | Per partecipare sabato devo prenotare? Quanto pago? |
 | **R**iduci | Copio solo l’avviso di fantasia. Lascio fuori nomi e recapiti. |
-| **O**sserva | Entrambi i chatbot dicono che devo prenotare. A dice che il laboratorio è gratuito. B dice che costa 5 euro. |
+| **O**sserva | Entrambi scrivono «Per partecipare sabato devi prenotare». A dice che il laboratorio è gratuito. B dice che costa 5 euro. |
 | **V**erifica | Nell’avviso leggo «Laboratorio gratuito» e «Solo il sabato è obbligatoria la prenotazione». |
 | **A**gisci | Per sabato devo prenotare e il costo è zero. Se nell’avviso mancasse il prezzo, chiederei conferma a chi organizza prima di avvisare il gruppo. |
 
@@ -65,6 +65,21 @@ La **A** di PROVA significa **Agisci**. Negli ultimi tre giorni della sfida di p
 - **Giorno 7 · Agisci.** Ora puoi scrivere «Sabato vi aspettiamo alla mostra fotografica nella sala del parco dalle 15.30 alle 18.30».
 
 **Controlla** · Dalle 15 alle 15.30 appendi le foto. Dalle 18.30 alle 19 le togli. Restano tre ore per le visite.
+
+<a id="test-finale"></a>
+
+## Come assegnare i punti al test finale
+
+Prima rispondi alle cinque domande di pagina 214. Poi confronta le tue risposte con la tabella di pagina 215. Per ogni «sì» segna 1 punto e per ogni «no» segna 0. Se una riga chiede due cose, servono entrambe. Puoi ottenere 2 punti per passo e 10 in totale.
+
+<details>
+<summary>Controlla i passi P, O e V con tre esempi</summary>
+
+- **P · Precisa**. Scrivi «Riassumi l’avviso per le famiglie in tre frasi». Se manca il testo dell’avviso, ottieni 1 punto per la lunghezza. Se copi anche l’avviso completo sotto la richiesta, ottieni 2 punti.
+- **O · Osserva**. La chat ha aggiunto due obblighi. Ottieni 1 punto se scrivi che la prenotazione è consigliata e 1 se scrivi che i materiali sono inclusi.
+- **V · Verifica**. Ottieni 1 punto per il calcolo corretto e 1 per il totale. Se scrivi solo «24 euro», ottieni 1 punto. Sia «3 × 8 = 24 euro» sia «8 + 8 + 8 = 24 euro» valgono 2 punti.
+
+</details>
 
 ## Diario da copiare
 

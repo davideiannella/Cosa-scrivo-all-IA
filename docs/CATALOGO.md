@@ -2,11 +2,17 @@
 
 [Guida](../README.md) · [Primi esempi](ESEMPI.md) · [Metodo PROVA](PROVA.md) · [Indice del libro](INDICE.md) · [Prove originali](RISULTATI.md)
 
-Il libro e questo catalogo propongono le stesse richieste. Se prepari una bozza, usa una chat senza permessi di invio.
+Qui trovi le richieste dei dieci laboratori delle pagine 199–208. Se prepari una bozza, usa una chat senza permessi di invio.
 
-Un **prompt** è la richiesta che scrivi nella chat. Per iniziare, scegli [P001](#p001). Copia il testo sotto «Tu scrivi», incollalo in una nuova chat e premi «Invia». Leggi la risposta che ricevi, poi apri «Una possibile risposta · Prova originale». Per la seconda prova resta nella stessa conversazione. Quando cambi laboratorio aprine una nuova.
+Un **prompt** è la richiesta che scrivi nella chat. Per iniziare, scegli [P001](#p001).
 
-Puoi anche fare tutto su carta. Copri la soluzione, scrivi la tua e confronta i dettagli. Le parole possono cambiare. Controlla soprattutto orari, importi e condizioni.
+1. Copia la prima richiesta sotto «Tu scrivi».
+2. Apri una nuova chat, incolla la richiesta e premi «Invia». Leggi la risposta.
+3. Torna al catalogo. Copia la seconda richiesta e inviala nella stessa chat.
+4. Verifica le due risposte sui dati delle richieste. Decidi che cosa correggere.
+5. Apri i riquadri «Una possibile risposta · Prova originale» e «Una possibile risposta · Variante originale» per confrontare i risultati.
+
+Quando cambi laboratorio, apri una nuova chat. Se preferisci usare carta e penna, scrivi le tue risposte prima di aprire i riquadri. Le parole possono cambiare. Controlla soprattutto orari, importi e condizioni.
 
 | Laboratorio | Argomento nel libro | Prova svolta |
 |---|---:|---:|
@@ -32,7 +38,7 @@ Argomento a pagina 65 · Prova svolta a pagina 199
 **Tu scrivi**
 
 ```text
-Venerdì l’incontro si sposta dalle 16 alle 17 nella sala al primo piano della biblioteca. Portare una poesia è facoltativo. Scrivi un invito in due frasi, solo con le nuove indicazioni.
+L’incontro di venerdì era previsto alle 16. Ora inizierà alle 17, nella sala al primo piano della biblioteca. Portare una poesia è facoltativo. Scrivi un invito in due frasi, solo con le nuove indicazioni.
 ```
 
 <details>
@@ -126,7 +132,7 @@ Il preventivo prevede 12 ore a 50 euro l’ora. Applica uno sconto del 10% al so
 
 **Controlla**
 
-Il lavoro costa 12 × 50 = 600 euro. Per trovare il 10% dividi 600 per 10. Ottieni 60 euro. Togli lo sconto al lavoro, poi aggiungi il viaggio a prezzo pieno. Paghi 600 − 60 + 40 = 580 euro.
+Il lavoro costa 12 × 50 = 600 euro. Il 10% di 600 è 60. Sottrai 60 euro dai 600 euro del lavoro. Restano 540 euro. Aggiungi 40 euro per il viaggio. In tutto paghi 580 euro.
 
 </details>
 
@@ -143,7 +149,16 @@ Per 12 ore a 50 euro l’ora porta lo sconto sul lavoro dal 10% al 15%. Aggiungi
 
 **Controlla**
 
-Il 15% di 600 è 600 × 15 ÷ 100 = 90 euro. Il viaggio costa ancora 40 euro. Paghi 600 − 90 + 40 = 550 euro. Rispetto ai 580 euro di prima risparmi altri 30 euro.
+Il 15% di 600 è 600 × 15 ÷ 100 = 90 euro. Il viaggio costa ancora 40 euro.
+
+| Voce | Sconto 10% | Sconto 15% |
+|---|---:|---:|
+| Lavoro | 600 euro | 600 euro |
+| Sconto | −60 euro | −90 euro |
+| Viaggio | +40 euro | +40 euro |
+| Totale | 580 euro | 550 euro |
+
+Paghi 600 − 90 + 40 = 550 euro. Risparmi 580 − 550 = 30 euro.
 
 </details>
 
@@ -185,7 +200,7 @@ Ora l’appuntamento è alle 11.30. Il viaggio dura sempre 25 minuti e voglio ar
 
 **Controlla**
 
-L’appuntamento passa dalle 11 alle 11.30. Puoi partire mezz’ora più tardi, alle 10.55 anziché alle 10.25. Aggiungi 25 minuti di viaggio. Arrivi alle 11.20, dieci minuti prima delle 11.30.
+L’appuntamento era previsto alle 11. Ora è fissato per le 11.30. Prima dovevi partire alle 10.25. Ora puoi partire alle 10.55. Aggiungi 25 minuti di viaggio. Arrivi alle 11.20, dieci minuti prima delle 11.30.
 
 </details>
 
@@ -225,7 +240,9 @@ Voglio risolvere 3x + 4 = 19. Fammi una sola domanda sul primo passaggio e aspet
 
 **Controlla**
 
-I «membri» sono i due lati del segno =. La x è il numero da scoprire. 3x significa 3 volte quel numero. Togli 4 da entrambi i lati. A sinistra resta 3x, a destra 19 − 4 = 15. Ora hai 3x = 15.
+I membri sono le espressioni a sinistra e a destra del segno di uguale. La x è il numero da scoprire. 3x significa 3 volte quel numero. Fermati e scrivi la tua risposta.
+
+Ora controlla. Togli 4 da entrambi i lati. Resta 3x = 19 − 4, cioè 3x = 15.
 
 </details>
 
@@ -309,7 +326,9 @@ Con A pago 12 euro al mese e 30 euro una sola volta per attivare il servizio. Co
 
 **Controlla**
 
-Con A paghi 30 euro di attivazione, poi risparmi 15 − 12 = 3 euro al mese rispetto a B. Dopo 10 mesi hai recuperato 10 × 3 = 30 euro. Controlla la spesa totale. Con A spendi 10 × 12 + 30 = 150 euro. Con B spendi 10 × 15 = 150 euro. Dall’undicesimo mese conviene A.
+Con A paghi 3 euro in meno al mese (15 − 12 = 3). In 10 mesi la differenza di 10 × 3 = 30 euro copre il costo di attivazione.  
+In 10 mesi con A spendi 10 × 12 + 30 = 150 euro.  
+Con B spendi 10 × 15 = 150 euro.
 
 </details>
 
@@ -326,7 +345,18 @@ Con A pago 12 euro al mese più 30 euro di attivazione una sola volta. Con B pag
 
 **Controlla**
 
-In sei mesi con B risparmi 102 − 90 = 12 euro. In dodici mesi conviene A e risparmi 180 − 174 = 6 euro. Prima di scegliere, chiediti per quanti mesi userai il servizio.
+| Durata | Offerta A | Offerta B |
+|---|---:|---:|
+| 6 mesi | 102 euro | 90 euro |
+| 10 mesi | 150 euro | 150 euro |
+| 12 mesi | 174 euro | 180 euro |
+
+In 6 mesi con B risparmi 102 − 90 = 12 euro.  
+In 12 mesi con A risparmi 180 − 174 = 6 euro.
+
+Se userai il servizio per meno di 10 mesi, scegli B.  
+Se lo userai per 10 mesi, le due offerte costano uguale.  
+Se lo userai per più di 10 mesi, scegli A.
 
 </details>
 
@@ -368,7 +398,7 @@ Riscrivi «Per entrare, mostra il biglietto» iniziando con l’azione da compie
 
 **Controlla**
 
-Leggi a qualcuno «Per entrare, mostra il biglietto». Chiedi «Che cosa devi fare per entrare?». Poi leggi «Mostra il biglietto per entrare» e ripeti la domanda. Se risponde tutte e due le volte «Mostrare il biglietto», ha capito entrambe le versioni.
+Leggi «Per entrare, mostra il biglietto» a una persona e «Mostra il biglietto per entrare» a un’altra. Chiedi a ciascuna «Che cosa devi fare per entrare?». Così la seconda risposta non dipende dal ricordo della prima. Se sei da solo, cerca in entrambe le versioni l’azione richiesta. Devi mostrare il biglietto.
 
 </details>
 
