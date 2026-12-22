@@ -2,6 +2,8 @@
 
 [Guida](../README.md) · [Primi esempi](ESEMPI.md) · [Metodo PROVA](PROVA.md) · [Indice del libro](INDICE.md) · [Prove originali](RISULTATI.md)
 
+**Se hai meno di 18 anni**, leggi prima pagina 11 del libro con un adulto. Puoi svolgere gli esercizi anche sul quaderno, senza aprire una chat.
+
 Qui trovi le richieste dei dieci laboratori delle pagine 199–208. Se prepari una bozza, usa una chat senza permessi di invio.
 
 Un **prompt** è la richiesta che scrivi nella chat. Per iniziare, scegli [P001](#p001).
@@ -27,7 +29,7 @@ Quando cambi laboratorio, apri una nuova chat. Se preferisci usare carta e penna
 | [P009 · Un orario è ancora valido?](#p009) | p. 185 | p. 207 |
 | [P010 · Le domande per il tecnico](#p010) | p. 191 | p. 208 |
 
-I testi da copiare sono pensati per esercitarti. In alcune richieste abbiamo tolto il risultato dalla domanda o reso più chiaro il compito. Le risposte di confronto provengono dalle [prove del 19 dicembre 2026](RISULTATI.md), dove trovi le formulazioni usate quel giorno.
+Per esercitarti abbiamo riscritto **19 richieste su 20**. In alcune richieste abbiamo tolto il risultato dalla domanda o reso più chiaro il compito. Le risposte di confronto provengono dalle [prove del 19 dicembre 2026](RISULTATI.md), dove trovi le formulazioni usate quel giorno.
 
 ## P001
 
@@ -227,6 +229,8 @@ Le risposte originali sono riportate nei due riquadri di confronto qui sopra e n
 
 Argomento a pagina 114 · Prova svolta a pagina 203
 
+**Prima di iniziare** · Dopo la prima domanda della chat, copri la seconda richiesta. Scrivi sul quaderno quale operazione faresti e perché.
+
 **Tu scrivi**
 
 ```text
@@ -245,6 +249,8 @@ I membri sono le espressioni a sinistra e a destra del segno di uguale. La x è 
 Ora controlla. Togli 4 da entrambi i lati. Resta 3x = 19 − 4, cioè 3x = 15.
 
 </details>
+
+**Fermati qui.** Hai già provato a rispondere? Solo dopo aver scritto il tuo primo passaggio, confrontalo con quello qui sotto.
 
 **Tu scrivi · Seconda prova nella stessa chat**
 
@@ -284,7 +290,7 @@ Scrivi una bozza più cortese di «Mandami il documento entro giovedì». Conser
 
 **Controlla**
 
-«Potresti» e «per favore» rendono la richiesta più cortese. «Entro giovedì» significa che il documento può arrivare prima, ma giovedì è l’ultimo giorno utile. La chat non ha aggiunto motivi.
+«Potresti» e «per favore» rendono la richiesta più cortese. «Entro giovedì» significa che puoi inviarlo anche prima. Giovedì è l’ultimo giorno utile per inviarlo. La chat non ha aggiunto motivi.
 
 </details>
 

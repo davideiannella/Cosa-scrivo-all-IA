@@ -73,11 +73,13 @@ La **A** di PROVA significa **Agisci**. Negli ultimi tre giorni della sfida di p
 Prima rispondi alle cinque domande di pagina 214. Poi confronta le tue risposte con la tabella di pagina 215. Per ogni «sì» segna 1 punto e per ogni «no» segna 0. Se una riga chiede due cose, servono entrambe. Puoi ottenere 2 punti per passo e 10 in totale.
 
 <details>
-<summary>Controlla i passi P, O e V con tre esempi</summary>
+<summary>Controlla tutti e cinque i passi del test</summary>
 
 - **P · Precisa**. Scrivi «Riassumi l’avviso per le famiglie in tre frasi». Se manca il testo dell’avviso, ottieni 1 punto per la lunghezza. Se copi anche l’avviso completo sotto la richiesta, ottieni 2 punti.
-- **O · Osserva**. La chat ha aggiunto due obblighi. Ottieni 1 punto se scrivi che la prenotazione è consigliata e 1 se scrivi che i materiali sono inclusi.
+- **R · Riduci**. Ottieni 1 punto se dici che nomi e recapiti degli iscritti non servono e 1 se spieghi che per fare il riassunto basta il testo dell’avviso.
+- **O · Osserva**. Ottieni 1 punto se scrivi che prenotare è consigliato, ma non è obbligatorio. Ottieni un altro punto se scrivi che i materiali sono inclusi nel prezzo.
 - **V · Verifica**. Ottieni 1 punto per il calcolo corretto e 1 per il totale. Se scrivi solo «24 euro», ottieni 1 punto. Sia «3 × 8 = 24 euro» sia «8 + 8 + 8 = 24 euro» valgono 2 punti.
+- **A · Agisci**. Ottieni 1 punto se noti che l’avviso non dice se deve pagare anche chi accompagna un minore senza partecipare. Ottieni un altro punto se proponi di chiederlo alla segreteria.
 
 </details>
 

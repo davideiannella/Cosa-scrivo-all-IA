@@ -2,6 +2,10 @@
 
 [Guida](../README.md) · [Catalogo dei laboratori](CATALOGO.md) · [Indice delle richieste](INDICE.md)
 
+**Se hai meno di 18 anni**, leggi prima pagina 11 del libro con un adulto. Puoi svolgere gli esercizi anche sul quaderno, senza aprire una chat.
+
+Per gli esercizi con i messaggi, usa dati inventati e una chat senza permessi di invio. Fermati alla bozza.
+
 Scegli uno dei 15 esempi e chiediti «Che cosa voglio ottenere dalla chat?». Copia il testo sotto «Tu scrivi» in una nuova chat e premi «Invia». Su carta, scrivi tu la risposta. Apri il riquadro sotto la richiesta per confrontare i risultati. In «Controlla» trovi la spiegazione.
 
 Le situazioni e le risposte sono simulate. Per le prove svolte dall’agente consulta i [risultati dei laboratori](RISULTATI.md).

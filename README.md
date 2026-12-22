@@ -6,11 +6,13 @@ Vuoi scrivere un invito, controllare un preventivo o capire un avviso? Qui puoi 
 
 ## Da dove cominciare
 
+**Se hai meno di 18 anni**, leggi prima pagina 11 del libro con un adulto. Puoi svolgere gli esercizi anche sul quaderno, senza aprire una chat.
+
 A pagina 20 trovi «Il primo esercizio guidato con il metodo PROVA». Prima di scrivere, chiediti «Che cosa voglio ottenere dalla chat?».
 
 - **Tu scrivi** · Copia nella chat soltanto il testo sotto questo titolo.
 - **Una possibile risposta** · È un esempio da verificare. Nei confronti, leggi tutte le risposte e cerca tu gli errori.
-- **Una possibile risposta da correggere** · Nell’esempio c’è un errore inserito apposta. Prova a trovarlo.
+- **Una possibile risposta da correggere** · Ci sono uno o più errori voluti. Prova a trovarli.
 - **Controlla** · Scopri quale dettaglio verificare, come farlo e perché è importante.
 - **Attenzione** · Scopri che cosa può andare storto e come evitarlo.
 
@@ -23,12 +25,12 @@ Nel libro il percorso ha tre parti. Impari a fare una richiesta, la metti alla p
 Usa solo dati inventati. Anche senza il nome, il mestiere e l’indirizzo possono far riconoscere una persona. Trovi un esempio a pagina 47. Per le bozze scegli una chat che non possa inviare messaggi per conto tuo. La frase «Lascia a me l’invio» chiarisce lo scopo della richiesta, ma non cambia i permessi concessi al servizio.
 
 1. Se è la prima volta, apri i [15 esempi spiegati](docs/ESEMPI.md). Il primo mostra perché una chat può suggerire un percorso quando volevi scrivere un invito.
-2. Scegli un [laboratorio](docs/CATALOGO.md). Copia la prima richiesta, apri una nuova chat, incollala e premi «Invia». Leggi la risposta. Torna al catalogo, copia la seconda richiesta e inviala nella stessa chat. Verifica i dati e decidi che cosa correggere. Poi apri i due riquadri «Una possibile risposta» per confrontare i risultati.
+2. Scegli un [laboratorio](docs/CATALOGO.md). Copia la prima richiesta, apri una nuova chat, incollala e premi «Invia». Leggi la risposta. Se la chat ti fa una domanda, prova a rispondere sul quaderno prima di leggere la seconda richiesta. Torna al catalogo, copia la seconda richiesta e inviala nella stessa chat. Verifica i dati e decidi che cosa correggere. Poi apri i due riquadri «Una possibile risposta» per confrontare i risultati.
 3. Annota il dettaglio che è cambiato nella [scheda PROVA](docs/PROVA.md). Trovi anche un esempio già svolto.
 
 **Cerchi un esercizio del libro?** Nell’[indice dei 169 riquadri «Tu scrivi»](docs/INDICE.md) trovi le pagine del cartaceo e i titoli da cercare sul Kindle. Le richieste distinte sono **168**. La stessa richiesta sulla passeggiata fotografica compare alle pagine 145 e 149.
 
-Per leggere le richieste usate dall’agente il 19 dicembre 2026 e le sue 20 risposte, apri le [prove originali dei laboratori](docs/RISULTATI.md). Per valutare i tuoi progressi, fai il test a pagina 214 e poi [controlla come assegnare i punti](docs/PROVA.md#test-finale).
+Per esercitarti abbiamo riscritto 19 richieste su 20. Le risposte di confronto sono quelle delle prove originali. Per leggere le richieste usate dall’agente il 19 dicembre 2026 e le sue 20 risposte, apri le [prove originali dei laboratori](docs/RISULTATI.md). Per valutare i tuoi progressi, fai il test a pagina 214 e poi [controlla come assegnare i punti](docs/PROVA.md#test-finale).
 
 ## Come controlli le risposte di due chatbot?
 

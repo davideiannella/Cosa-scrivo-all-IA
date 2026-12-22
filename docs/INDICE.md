@@ -10,11 +10,13 @@ A pagina 65 puoi esercitarti con [l’invito della biblioteca](ESEMPI.md#poesia)
 
 ## Come usare i modelli e gli allegati
 
+A pagina 57 trovi i passaggi per creare e ritrovare il PDF della prova. Apri il file e controlla che contenga soltanto il testo inventato dell’esercizio.
+
 Alle pagine 58, 61 e 62 puoi esercitarti senza allegati. Copia nella chat tutto il riquadro «Tu scrivi». Se invece vuoi allegare un file, usa «+» o la graffetta e segui le indicazioni della pagina.
 
 - **Pagina 58 · La gita.** Salva in Gita.pdf solo il testo dopo «Avviso». Nella chat copia la richiesta fino a prima della riga «Avviso».
 - **Pagina 61 · Il cartello.** Scrivi su un foglio il testo dopo «Cartello». Fotografa soltanto il foglio e copia la richiesta fino a prima di «Cartello». Una foto può contenere dati sulla posizione. Nel dubbio usa il testo.
-- **Pagina 62 · La prova del coro.** Anche la voce può farti riconoscere. Se vuoi condividerla, registra solo le due frasi dopo «Messaggio». Evita voci altrui e dati privati. Copia la richiesta fino a prima di «Messaggio».
+- **Pagina 62 · La prova del coro.** Anche la voce può farti riconoscere. Se sei minorenne o non vuoi condividerla, usa la prova senza file. Altrimenti registra solo le due frasi dopo «Messaggio». Evita voci altrui e dati privati. Copia la richiesta fino a prima di «Messaggio».
 
 **Tu scrivi · Pagina 61**
 
@@ -114,6 +116,10 @@ Il ritrovo è alle 8.45 e la partenza alle 9. X sbaglia il primo controllo. Y li
 
 Per ripetere la prova, apri due nuove chat. Invia la stessa richiesta a entrambe. Annota la data, il servizio e, se li vedi, il modello e gli strumenti usati. Annota anche gli eventuali chiarimenti. Copia una risposta per foglio e scrivi sul retro quale chat l’ha prodotta. Assegna i punti prima di girare i fogli. A parità di punti, correggi gli errori e scegli il testo più chiaro.
 
+## Le sedie libere e i posti disponibili
+
+Alle pagine 152–153 ci sono 30 sedie e 24 iscritti. Restano 6 sedie libere. Le 13 fotocamere bastano per 26 persone perché ciascuna può essere usata da due partecipanti. Quanti nuovi iscritti puoi accettare? Solo 2, perché 26 − 24 = 2.
+
 ## Che cosa significa meno uno?
 
 A pagina 155 hai cinque posti e sei conferme. Apri un foglio di calcolo. Ogni casella si chiama cella. A2 è la cella della colonna A alla riga 2. Scrivi 5 in A2, 6 in B2 e lascia vuota la colonna C. In D2 digita `=A2-B2` e premi Invio. Su carta fai 5 − 6 = −1.
@@ -129,11 +135,11 @@ Per un corso di cinque posti risultano sei conferme. Prepara due bozze. Avvisa i
 <details>
 <summary>Una possibile risposta e il controllo delle due bozze</summary>
 
-**Al pubblico** · Stiamo controllando le conferme. Vi faremo sapere se ci sono posti disponibili.
+**Al pubblico** · Stiamo verificando quanti posti sono disponibili.
 
 **Alla segreteria** · Ci sono sei conferme per cinque posti. Puoi verificare se qualcuno è stato registrato più volte?
 
-**Controlla** · Sei conferme non significano sei persone diverse. Prima di scrivere «Posti esauriti», aspetta che la segreteria confermi cinque iscrizioni valide.
+**Controlla** · Sei conferme non significano sei persone diverse. Evita di promettere un aggiornamento se nessuno lo ha deciso. Prima di scrivere «Posti esauriti», aspetta che la segreteria confermi cinque iscrizioni valide.
 
 </details>
 
